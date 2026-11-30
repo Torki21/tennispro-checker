@@ -248,8 +248,8 @@
     "text": "Op voorraad"
   },
   "babolat_gold_728808": {
-    "status": "green",
-    "text": "Op voorraad"
+    "status": "red",
+    "text": "Niet op voorraad"
   },
   "bullpadel_457646": {
     "status": "green",
