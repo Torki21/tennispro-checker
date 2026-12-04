@@ -140,8 +140,8 @@
     "text": "Op voorraad"
   },
   "babolat_254829": {
-    "status": "red",
-    "text": "Niet op voorraad"
+    "status": "green",
+    "text": "Op voorraad"
   },
   "sports_tutor_4153": {
     "status": "green",
