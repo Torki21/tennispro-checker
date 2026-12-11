@@ -128,8 +128,8 @@
     "text": "Niet op voorraad"
   },
   "babolat_81109": {
-    "status": "red",
-    "text": "Niet op voorraad"
+    "status": "green",
+    "text": "Op voorraad"
   },
   "babolat_777156": {
     "status": "green",
