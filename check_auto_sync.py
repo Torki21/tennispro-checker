@@ -44,15 +44,22 @@ def get_jouwweb_product_urls():
             print(f"Kon sitemap {sm_url} niet lezen: {e}")
     return sorted(urls)
 
-def extract_unlimited_skus_from_page(page_url):
-    """Haalt alleen SKU's op van producten/varianten waarbij Voorraad op 'Onbeperkt' staat."""
+def extract_page_info(page_url):
+    """Haalt producttitel en SKU's (met Voorraad = Onbeperkt) op van jouw JouwWeb-pagina."""
     try:
         html = fetch_text(page_url)
     except Exception:
-        return []
+        return "", []
 
     if "Artikelnummer:" not in html and "artikelnummer" not in html.lower():
-        return []
+        return "", []
+
+    # Haal H1 producttitel op als fallback-zoekterm
+    title = ""
+    m_h1 = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.DOTALL | re.IGNORECASE)
+    if m_h1:
+        title = re.sub(r"<[^>]+>", " ", m_h1.group(1))
+        title = re.sub(r"\s+", " ", title).strip()
 
     unlimited_skus = set()
     variant_blocks = re.findall(r'\{[^{}]*"(?:sku|articleNumber|article_number)"\s*:\s*"[^"]+"[^{}]*\}', html, re.IGNORECASE)
@@ -85,10 +92,12 @@ def extract_unlimited_skus_from_page(page_url):
             for m in re.finditer(r"Artikelnummer:\s*([A-Za-z0-9._-]+)", clean_text):
                 unlimited_skus.add(m.group(1).strip())
 
-    return sorted(unlimited_skus)
+    return title, sorted(unlimited_skus)
 
-def find_tennispro_product_handle(base_ref):
-    query = urllib.parse.quote(base_ref)
+def search_tennispro_handle(query_text):
+    if not query_text or len(query_text.strip()) < 3:
+        return None
+    query = urllib.parse.quote(query_text.strip())
     suggest_url = f"{TENNISPRO_NL}/search/suggest.json?q={query}&resources[type]=product&resources[limit]=5"
     try:
         raw = fetch_text(suggest_url)
@@ -99,13 +108,29 @@ def find_tennispro_product_handle(base_ref):
             if handle:
                 return handle
     except Exception as e:
-        print(f"Zoekfout op tennispro.nl voor {base_ref}: {e}")
+        print(f"Zoekfout op tennispro.nl voor '{query_text}': {e}")
+    return None
+
+def find_best_tennispro_handle(base_ref, full_sku, page_title):
+    """Probeert eerst volledige SKU, dan basisreferentie, en als laatste de producttitel."""
+    for candidate in [full_sku, base_ref]:
+        if candidate and len(candidate) >= 4:
+            h = search_tennispro_handle(candidate)
+            if h:
+                return h
+
+    if page_title:
+        # Verwijder haakjes zoals (305 GR) of (24 TUBES) en vertaal 12R -> 12 Rackets voor betere match
+        clean_title = re.sub(r"\([^)]*\)", " ", page_title)
+        clean_title = re.sub(r"\b(\d+)R\b", r"\1 Rackets", clean_title, flags=re.IGNORECASE)
+        clean_title = re.sub(r"\s+", " ", clean_title).strip()
+        h = search_tennispro_handle(clean_title)
+        if h:
+            return h
     return None
 
 def extract_variant_stock_counts(html, variants):
-    """Zoekt per variant-ID en in de pagina-HTML naar het hoogste zichtbare voorraadcijfer (5+ wordt 5)."""
     variant_counts = {}
-
     for v in variants:
         vid = str(v.get("id", ""))
         if not vid:
@@ -185,30 +210,34 @@ def main():
     urls = get_jouwweb_product_urls()
     print(f"   {len(urls)} pagina's gevonden in sitemap.")
 
-    all_skus = set()
+    # Bewaar per basisreferentie zowel de SKU's als de bijbehorende paginatitel
+    base_items = {}
     for url in urls:
-        found = extract_unlimited_skus_from_page(url)
-        if found:
-            all_skus.update(found)
+        title, found_skus = extract_page_info(url)
+        for sku in found_skus:
+            m = re.match(r"^([A-Za-z0-9]+?)(?:[-_]([A-Za-z0-9.]+))?$", sku)
+            if m:
+                base = m.group(1)
+                entry = base_items.setdefault(base, {"skus": set(), "title": title})
+                entry["skus"].add(sku)
+                if title and not entry["title"]:
+                    entry["title"] = title
         time.sleep(0.15)
 
-    base_to_skus = {}
-    for sku in all_skus:
-        m = re.match(r"^([A-Za-z0-9]+?)(?:[-_]([A-Za-z0-9.]+))?$", sku)
-        if m:
-            base = m.group(1)
-            base_to_skus.setdefault(base, []).append(sku)
+    print(f"2. {len(base_items)} unieke basisreferenties vergelijken met tennispro.nl...")
+    for base_ref, info in base_items.items():
+        sku_list = sorted(info["skus"])
+        page_title = info["title"]
+        sample_sku = sku_list[0] if sku_list else base_ref
 
-    print(f"2. {len(base_to_skus)} unieke basisreferenties vergelijken met tennispro.nl...")
-    for base_ref, sku_list in base_to_skus.items():
         if len(base_ref) < 4:
             continue
 
-        handle = find_tennispro_product_handle(base_ref)
+        handle = find_best_tennispro_handle(base_ref, sample_sku, page_title)
         variants, variant_counts, page_max = check_shopify_product(handle) if handle else ([], {}, None)
 
         if not handle or not variants:
-            print(f"   Niet meer gevonden op tennispro.nl: {base_ref} -> Niet op voorraad")
+            print(f"   Niet gevonden op tennispro.nl: {base_ref} ({page_title}) -> Niet op voorraad")
             for sku in sku_list:
                 clean_sku = re.sub(r"[^a-z0-9]+", "_", sku.lower()).strip("_")
                 results[f"auto_{clean_sku}"] = {"status": "red", "text": "Niet op voorraad", "count": 0}
@@ -241,9 +270,15 @@ def main():
 
             suffix = normalize_suffix(v_title)
             if v_title.lower() == "default title" or len(variants) == 1:
-                k = f"{clean_handle}_{base_ref.lower()}"
-                results[k] = status_obj
-                found_keys_for_base.add(k)
+                # Koppel aan zowel base_ref als aan alle exacte JouwWeb-SKU's (zoals 751238_100)
+                k_base = f"{clean_handle}_{base_ref.lower()}"
+                results[k_base] = status_obj
+                found_keys_for_base.add(k_base)
+                for sku in sku_list:
+                    clean_sku = re.sub(r"[^a-z0-9]+", "_", sku.lower()).strip("_")
+                    k_full = f"{clean_handle}_{clean_sku}"
+                    results[k_full] = status_obj
+                    found_keys_for_base.add(k_full)
             else:
                 m_l = re.match(r"^l([1-5])$", suffix)
                 if m_l:
