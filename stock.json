@@ -314,5 +314,9 @@
   "babolat_pure_aero_lite_gen9_270": {
     "status": "orange",
     "text": "Nog 3 op voorraad"
+  },
+  "head_padel_pro_s_doos": {
+    "status": "red",
+    "text": "Niet op voorraad"
   }
 }
