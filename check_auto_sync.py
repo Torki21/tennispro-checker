@@ -190,9 +190,9 @@ def normalize_suffix(text):
     m_grip = re.search(r"\bl([1-5])\b", t)
     if m_grip:
         return f"l{m_grip.group(1)}"
-    m_gauge = re.search(r"1[.,](\d{2})", t)
+    m_gauge = re.search(r"\b([0-2])[.,](\d{2})\b", t)
     if m_gauge:
-        return f"1{m_gauge.group(1)}"
+        return f"{m_gauge.group(1)}{m_gauge.group(2)}"
     return re.sub(r"[^a-z0-9]+", "_", t).strip("_")
 
 def main():
