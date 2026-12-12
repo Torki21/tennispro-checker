@@ -54,7 +54,6 @@ def extract_page_info(page_url):
     if "Artikelnummer:" not in html and "artikelnummer" not in html.lower():
         return "", []
 
-    # Haal H1 producttitel op als fallback-zoekterm
     title = ""
     m_h1 = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.DOTALL | re.IGNORECASE)
     if m_h1:
@@ -120,7 +119,6 @@ def find_best_tennispro_handle(base_ref, full_sku, page_title):
                 return h
 
     if page_title:
-        # Verwijder haakjes zoals (305 GR) of (24 TUBES) en vertaal 12R -> 12 Rackets voor betere match
         clean_title = re.sub(r"\([^)]*\)", " ", page_title)
         clean_title = re.sub(r"\b(\d+)R\b", r"\1 Rackets", clean_title, flags=re.IGNORECASE)
         clean_title = re.sub(r"\s+", " ", clean_title).strip()
@@ -210,7 +208,6 @@ def main():
     urls = get_jouwweb_product_urls()
     print(f"   {len(urls)} pagina's gevonden in sitemap.")
 
-    # Bewaar per basisreferentie zowel de SKU's als de bijbehorende paginatitel
     base_items = {}
     for url in urls:
         title, found_skus = extract_page_info(url)
@@ -270,7 +267,6 @@ def main():
 
             suffix = normalize_suffix(v_title)
             if v_title.lower() == "default title" or len(variants) == 1:
-                # Koppel aan zowel base_ref als aan alle exacte JouwWeb-SKU's (zoals 751238_100)
                 k_base = f"{clean_handle}_{base_ref.lower()}"
                 results[k_base] = status_obj
                 found_keys_for_base.add(k_base)
