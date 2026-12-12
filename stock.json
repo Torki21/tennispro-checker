@@ -400,14 +400,14 @@
     "count": null
   },
   "babolat_exercise_fz_hoodie_200306935": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "babolat_exercise_fz_hoodie_zijdeachtig_blauw_l": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "babolat_exercise_fz_hoodie_200306936": {
     "status": "green",
@@ -431,11 +431,13 @@
   },
   "yonex_babolat_pure_aero_t_l_si_jr26_gen9_2026_320300590": {
     "status": "green",
-    "text": "Op voorraad"
+    "text": "Op voorraad",
+    "count": null
   },
   "yonex_babolat_pure_aero_t_l_si_jr26_gen9_2026_101572": {
     "status": "green",
-    "text": "Op voorraad"
+    "text": "Op voorraad",
+    "count": null
   },
   "elektronische_bespanmachine_cb_14_pro_33010009": {
     "status": "green",
@@ -443,9 +445,9 @@
     "count": null
   },
   "elektronische_bespanmachine_cb_14_pro_praktische": {
-    "status": "red",
-    "text": "Niet op voorraad",
-    "count": 0
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "wilson_defyer_super_tour_9_tas_241500547": {
     "status": "red",
@@ -463,9 +465,9 @@
     "count": 3
   },
   "gamma_whopper_140_ballenverzamelmand_art694": {
-    "status": "orange",
-    "text": "Nog 3 op voorraad",
-    "count": 3
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "babolat_ballenmand_voor_72_ballen_360100013": {
     "status": "green",
@@ -473,9 +475,9 @@
     "count": null
   },
   "babolat_ballenmand_voor_72_ballen_730002": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "asics_paris_1_t_shirt_200211824": {
     "status": "red",
@@ -558,22 +560,24 @@
     "count": null
   },
   "standaardoptie_voor_cb14pro_cb10pro_cb10_cb14pied": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "new_balance_t_shirt_rectangle_relaxed_2_202706064": {
-    "status": "green",
-    "text": "Op voorraad"
-  },
-  "new_balance_t_shirt_rectangle_relaxed_2_trendy_wit_s": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
+  "new_balance_t_shirt_rectangle_relaxed_2_202706064": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "new_balance_t_shirt_rectangle_relaxed_2_trendy_wit_s": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "new_balance_t_shirt_rectangle_relaxed_2_202706065": {
     "status": "red",
-    "text": "Niet op voorraad"
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "new_balance_t_shirt_rectangle_relaxed_2_trendy_wit_m": {
     "status": "red",
@@ -582,7 +586,8 @@
   },
   "new_balance_t_shirt_rectangle_relaxed_2_202706066": {
     "status": "red",
-    "text": "Niet op voorraad"
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "new_balance_t_shirt_rectangle_relaxed_2_trendy_wit_l": {
     "status": "red",
@@ -591,12 +596,13 @@
   },
   "new_balance_t_shirt_rectangle_relaxed_2_202706067": {
     "status": "green",
-    "text": "Op voorraad"
+    "text": "Op voorraad",
+    "count": null
   },
   "new_balance_t_shirt_rectangle_relaxed_2_trendy_wit_xl": {
-    "status": "red",
-    "text": "Niet op voorraad",
-    "count": 0
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "doos_met_18_kokers_van_4_head_tour_xt_ballen_350400061": {
     "status": "green",
@@ -729,12 +735,14 @@
     "count": 0
   },
   "doos_met_18_tubes_van_4_ballen_head_tour_350400047": {
-    "status": "green",
-    "text": "Op voorraad"
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "doos_met_18_tubes_van_4_ballen_head_tour_570704": {
-    "status": "green",
-    "text": "Op voorraad"
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "buis_voor_het_verzamelen_van_babolatballen_360100015": {
     "status": "green",
@@ -742,9 +750,9 @@
     "count": null
   },
   "buis_voor_het_verzamelen_van_babolatballen_730018": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "babolat_ballentas_capaciteit_120_ballen_360100009": {
     "status": "green",
@@ -772,9 +780,9 @@
     "count": 3
   },
   "bullpadel_ballenverzamelmand_458540": {
-    "status": "orange",
-    "text": "Nog 3 op voorraad",
-    "count": 3
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "head_touch_prestige_tour_2018_snaar_320300244": {
     "status": "green",
@@ -810,14 +818,14 @@
     "count": null
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_1": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l1": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_100600499": {
     "status": "green",
@@ -825,14 +833,14 @@
     "count": null
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_2": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l2": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_100600500": {
     "status": "green",
@@ -840,14 +848,14 @@
     "count": null
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_3": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l3": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_100600501": {
     "status": "green",
@@ -855,14 +863,14 @@
     "count": null
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_4": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l4": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "buis_met_4_babolat_team_ballen_35010049": {
     "status": "green",
@@ -1033,7 +1041,8 @@
   },
   "babolat_pure_aero_rugzak_753114": {
     "status": "green",
-    "text": "Op voorraad"
+    "text": "Op voorraad",
+    "count": null
   },
   "padelracket_bullpadel_vertex_03_light_xseries_710800385": {
     "status": "green",
@@ -1286,9 +1295,9 @@
     "count": null
   },
   "tennisracket_head_squared_295_gr_232606_3": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "tennisracket_head_squared_295_gr_232606_l3": {
     "status": "green",
@@ -1506,6 +1515,196 @@
     "count": 0
   },
   "auto_wr8058001": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "nieuw_bespannen_babolat_evo_strike_racket_280_g_100102059": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "nieuw_bespannen_babolat_evo_strike_racket_280_g_staat_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "nieuw_bespannen_babolat_evo_strike_racket_280_g_staat_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "nieuw_bespannen_babolat_evo_strike_racket_280_g_100101688": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "nieuw_bespannen_babolat_evo_strike_racket_280_g_staat_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "nieuw_bespannen_babolat_evo_strike_racket_280_g_staat_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "nieuw_bespannen_babolat_evo_strike_racket_280_g_100101863": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "nieuw_bespannen_babolat_evo_strike_racket_280_g_staat_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "nieuw_bespannen_babolat_evo_strike_racket_280_g_staat_l3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "babolat_pure_drive_rh12_new_tennistas_751233_136": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennismachine_tournament_pack_1_doos_van_72_slinger_dunlop_fort_tr_plus_ballen_340100152": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennismachine_tournament_pack_1_doos_van_72_slinger_dunlop_fort_tr_plus_ballen_r10001b": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_rf_tournament_rackettas_9r_241500455": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_rf_tournament_rackettas_9r_wr8043301": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_rf_tournament_racketbag_15r_241500454": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_rf_tournament_racketbag_15r_wr8032701": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennismachine_tournament_pack_1_doos_van_72_slinger_dunlop_fort_tr_plus_ballen_r10050a": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "doos_met_24_kokers_van_3_padelballen_head_pro_540203_carton": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "doos_met_24_kokers_van_3_head_padel_pro_s_ballen_730100031": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "doos_met_24_kokers_van_3_head_padel_pro_s_ballen_540303": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "doos_met_24_kokers_van_3_head_padel_pro_s_ballen_540303_carton": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "doos_met_8_verpakkingen_van_3_kokers_met_3_head_padelballen_730100034": {
+    "status": "orange",
+    "text": "Nog 1 op voorraad",
+    "count": 1
+  },
+  "doos_met_8_verpakkingen_van_3_kokers_met_3_head_padelballen_575651": {
+    "status": "orange",
+    "text": "Nog 1 op voorraad",
+    "count": 1
+  },
+  "doos_met_8_verpakkingen_van_3_kokers_met_3_head_padelballen_575651_carton": {
+    "status": "orange",
+    "text": "Nog 1 op voorraad",
+    "count": 1
+  },
+  "doos_met_18_kokers_van_4_head_tour_xt_ballen_570824_18": {
+    "status": "green",
+    "text": "Op voorraad (5 stuks)",
+    "count": 5
+  },
+  "doos_met_18_tubes_van_4_ballen_head_tour_570704_18": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "yonex_babolat_pure_aero_t_l_si_jr26_gen9_2026_101572_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_tennistas_voor_12_rackets_751238_100": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_tennistas_voor_6_rackets_751239_100": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_rugzak_753114_100": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_232606_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_pluxqcar25": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_wr8058101": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_730002": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_730018": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_cb14pied": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_458540": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_art694": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
