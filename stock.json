@@ -318,5 +318,809 @@
   "head_padel_pro_s_doos": {
     "status": "red",
     "text": "Niet op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_100101967": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_101567_1": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_101567_l1": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_100101968": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_101567_2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_101567_l2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_100101969": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_101567_3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_101567_l3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_100101970": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_101567_4": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_101567_l4": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_exercise_fz_hoodie_200306933": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_exercise_fz_hoodie_zijdeachtig_blauw_s": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_exercise_fz_hoodie_200306934": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_exercise_fz_hoodie_zijdeachtig_blauw_m": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_exercise_fz_hoodie_200306935": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_exercise_fz_hoodie_zijdeachtig_blauw_l": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_exercise_fz_hoodie_200306936": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_exercise_fz_hoodie_zijdeachtig_blauw_xl": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_exercise_fz_hoodie_200306937": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_exercise_fz_hoodie_zijdeachtig_blauw_xxl": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "yonex_babolat_pure_aero_t_l_si_jr26_gen9_2026_320300590": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "yonex_babolat_pure_aero_t_l_si_jr26_gen9_2026_101572": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "elektronische_bespanmachine_cb_14_pro_33010009": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "elektronische_bespanmachine_cb_14_pro_praktische": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "wilson_defyer_super_tour_9_tas_241500547": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "wilson_defyer_super_tour_9_tas_wr8058101": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "gamma_whopper_140_ballenverzamelmand_310400087": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "gamma_whopper_140_ballenverzamelmand_art694": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_ballenmand_voor_72_ballen_360100013": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_ballenmand_voor_72_ballen_730002": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "asics_paris_1_t_shirt_200211824": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "asics_paris_1_t_shirt_deze_grijs_s": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "asics_paris_1_t_shirt_200211825": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "asics_paris_1_t_shirt_deze_grijs_m": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "asics_paris_1_t_shirt_200211826": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "asics_paris_1_t_shirt_deze_grijs_l": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "asics_paris_1_t_shirt_200211827": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "asics_paris_1_t_shirt_deze_grijs_xl": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "asics_paris_1_t_shirt_200211828": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "asics_paris_1_t_shirt_deze_grijs_xxl": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "elektronische_bespanmachine_cb_14_pro_professionele": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennispro_comfort_elite_snaarrol_200_meter_1_300300531": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennispro_comfort_elite_snaarrol_200_meter_1_comfortabele_125": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennispro_comfort_elite_snaarrol_200_meter_1_300300530": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennispro_comfort_elite_snaarrol_200_meter_1_comfortabele_130": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "standaardoptie_voor_cb14pro_cb10pro_cb10_33020007": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "standaardoptie_voor_cb14pro_cb10pro_cb10_cb14pied": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "new_balance_t_shirt_rectangle_relaxed_2_202706064": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "new_balance_t_shirt_rectangle_relaxed_2_trendy_wit_s": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "new_balance_t_shirt_rectangle_relaxed_2_202706065": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "new_balance_t_shirt_rectangle_relaxed_2_trendy_wit_m": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "new_balance_t_shirt_rectangle_relaxed_2_202706066": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "new_balance_t_shirt_rectangle_relaxed_2_trendy_wit_l": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "new_balance_t_shirt_rectangle_relaxed_2_202706067": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "new_balance_t_shirt_rectangle_relaxed_2_trendy_wit_xl": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "doos_met_18_kokers_van_4_head_tour_xt_ballen_350400061": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "doos_met_18_kokers_van_4_head_tour_xt_ballen_570824": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_100101974": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_101569_1": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_101569_l1": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_100101975": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_101569_2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_101569_l2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_100101976": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_101569_3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_101569_l3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_100101977": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_101569_4": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_101569_l4": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_boom_pro_racket_310_g_100402245": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_boom_pro_racket_310_g_profiteer_1": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_boom_pro_racket_310_g_profiteer_l1": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_boom_pro_racket_310_g_100401913": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_boom_pro_racket_310_g_profiteer_2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_boom_pro_racket_310_g_profiteer_l2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_boom_pro_racket_310_g_100401914": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_boom_pro_racket_310_g_profiteer_3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_boom_pro_racket_310_g_profiteer_l3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_boom_pro_racket_310_g_100401915": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_boom_pro_racket_310_g_profiteer_4": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_boom_pro_racket_310_g_profiteer_l4": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "doos_met_18_tubes_van_4_ballen_head_tour_350400047": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "doos_met_18_tubes_van_4_ballen_head_tour_570704": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "buis_voor_het_verzamelen_van_babolatballen_360100015": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "buis_voor_het_verzamelen_van_babolatballen_730018": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_ballentas_capaciteit_120_ballen_360100009": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_ballentas_capaciteit_120_ballen_730012": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "padelracket_nox_quantum_carbon_12k_710400260": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "padelracket_nox_quantum_carbon_12k_pluxqcar25": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "bullpadel_ballenverzamelmand_770100022": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "bullpadel_ballenverzamelmand_458540": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_touch_prestige_tour_2018_snaar_320300244": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_touch_prestige_tour_2018_snaar_232538": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_babol_color_marker_3_37060019": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_babol_color_marker_3_babolat": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "pak_van_3_tubes_met_3_head_padelballen_730100010": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "pak_van_3_tubes_met_3_head_padelballen_575651": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_100600498": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_1": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l1": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_100600499": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_100600500": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_100600501": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_4": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l4": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "buis_met_4_babolat_team_ballen_35010049": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "buis_met_4_babolat_team_ballen_502035": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_zonnebril_sport_nieuwzilver_2_220600897": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_zonnebril_sport_nieuwzilver_2_licht": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "wilson_defyer_duffeltas_241500548": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "wilson_defyer_duffeltas_wr8058201": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "tube_met_3_head_padel_pro_s_ballen_730100032": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tube_met_3_head_padel_pro_s_ballen_540303": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_tennistas_voor_12_rackets_240300319": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_tennistas_voor_12_rackets_751238": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_tennistas_voor_6_rackets_240300320": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_tennistas_voor_6_rackets_751239": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_rugzak_240300321": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_rugzak_duurzaam": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_100101985": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_101571_l0": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_100101986": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_101571_1": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_101571_l1": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_100101987": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_101571_2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_101571_l2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_100101988": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_101571_3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_101571_l3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_100101989": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_101571_4": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_team_gen9_racket_285_gr_101571_l4": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "buis_met_4_ballen_babolat_gold_championship_350100045": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "buis_met_4_ballen_babolat_gold_championship_502082": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "doos_met_18_kokers_van_4_ballen_babolat_team_all_court_350100027": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "doos_met_18_kokers_van_4_ballen_babolat_team_all_court_502081": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "elektronische_snaarbespanmachine_cb_26_zonder_standaard_330100022": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "elektronische_snaarbespanmachine_cb_26_zonder_standaard_cb26": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_pure_aero_rugzak_753114": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "padelracket_bullpadel_vertex_03_light_xseries_710800385": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "padelracket_bullpadel_vertex_03_light_xseries_448487": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "doos_met_24_kokers_van_3_padelballen_head_pro_730100030": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "doos_met_24_kokers_van_3_padelballen_head_pro_540203": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "elektronische_bespanmachine_cb_14_pro_cb14pro": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_230405386": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_ontdek_zwart_41": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_230405387": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_ontdek_zwart_42": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_230405388": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_ontdek_zwart_42_5": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_230405389": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_ontdek_zwart_43": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_230405390": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_ontdek_zwart_44": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_230405391": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_ontdek_zwart_44_5": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_230405392": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_ontdek_zwart_45": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_230405393": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_ontdek_zwart_46": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_230405394": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_ontdek_zwart_46_5": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_230405395": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "head_padelschoenen_endure_pro_alle_ondergronden_1_ontdek_zwart_47": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "elektronische_snaarbespanmachine_cb_20_met_standaard_330100009": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "elektronische_snaarbespanmachine_cb_20_met_standaard_cb20": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "wilson_defyer_super_tour_15_tas_241500546": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "wilson_defyer_super_tour_15_tas_wr8058001": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "beschermband_babolat_suptape_zwart_32020006": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "beschermband_babolat_suptape_zwart_soepel": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_gold_all_court_doos_met_18_kokers_van_4_ballen_350100051": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_gold_all_court_doos_met_18_kokers_van_4_ballen_502085": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_100802645": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_wr215311u_1": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_wr215311u_l1": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_100802646": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_wr215311u_2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_wr215311u_l2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_100802647": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_wr215311u_3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_wr215311u_l3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_100802648": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_wr215311u_4": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_wilson_defyer_98_pro_v1_305_gr_wr215311u_l4": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "babolat_ballentas_capaciteit_120_ballen_730010": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_head_squared_295_gr_100402345": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "tennisracket_head_squared_295_gr_232606_1": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "tennisracket_head_squared_295_gr_232606_l1": {
+    "status": "red",
+    "text": "Niet op voorraad"
+  },
+  "tennisracket_head_squared_295_gr_100402346": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_head_squared_295_gr_232606_2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_head_squared_295_gr_232606_l2": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_head_squared_295_gr_100402453": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_head_squared_295_gr_232606_3": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "tennisracket_head_squared_295_gr_232606_l3": {
+    "status": "green",
+    "text": "Op voorraad"
   }
 }
