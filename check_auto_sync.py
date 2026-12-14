@@ -221,14 +221,14 @@ def main():
         if found_skus and printed_samples < 8:
             print(f"   Product gevonden: {title} -> {found_skus}")
             printed_samples += 1
-        for sku in found_skus:
-            m = re.match(r"^([A-Za-z0-9]+?)(?:[-_]([A-Za-z0-9.]+))?$", sku)
-            if m:
-                base = m.group(1)
-                entry = base_items.setdefault(base, {"skus": set(), "title": title})
-                entry["skus"].add(sku)
-                if title and not entry["title"]:
-                    entry["title"] = title
+      for sku in found_skus:
+            # Splits alleen het laatste variantdeel (-1, -2, -120, -125, -CARTON) af zodat TAR-BOB-SI-120 -> TAR-BOB-SI blijft
+            m = re.match(r"^([A-Za-z0-9-]+?)(?:[-_]([0-9]{1,3}|CARTON|DOOS))?$", sku, re.IGNORECASE)
+            base = m.group(1) if m else sku
+            entry = base_items.setdefault(base, {"skus": set(), "title": title})
+            entry["skus"].add(sku)
+            if title and not entry["title"]:
+                entry["title"] = title
         time.sleep(0.1)
 
     if not base_items:
