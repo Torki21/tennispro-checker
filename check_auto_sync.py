@@ -70,7 +70,6 @@ def extract_page_info(page_url):
     except Exception:
         return "", [], False
 
-    # Controleer of het echt een productpagina is (heeft winkelwagenknop, prijs of /product/ in URL)
     is_product_page = ("/product/" in page_url.lower()) or ("in winkelwagen" in raw_html.lower())
 
     no_scripts = re.sub(r"<script\b[^>]*>.*?</script>", " ", raw_html, flags=re.DOTALL | re.IGNORECASE)
@@ -83,7 +82,6 @@ def extract_page_info(page_url):
         title = re.sub(r"<[^>]+>", " ", m_h1.group(1))
         title = re.sub(r"\s+", " ", title).strip()
 
-    # Fallback titel uit <title> als <h1> te kort is (zoals "GEN9 (270 GR)" of "Rough 200m")
     m_title = re.search(r"<title[^>]*>(.*?)</title>", decoded_html, re.DOTALL | re.IGNORECASE)
     if m_title:
         doc_title = re.sub(r"<[^>]+>", " ", m_title.group(1))
@@ -116,7 +114,10 @@ def extract_page_info(page_url):
 
 def title_words(text):
     words = re.findall(r"[a-z0-9]+", (text or "").lower())
-    stop = {"racket", "tennisracket", "tennistas", "tas", "snaar", "tennissnaar", "rol", "gr", "de", "het", "een", "200m", "12m"}
+    stop = {
+        "racket", "tennisracket", "tennistas", "tas", "snaar", "tennissnaar",
+        "rol", "gr", "de", "het", "een", "onbesnaard", "besnaard", "grijs", "zwart", "wit", "blauw"
+    }
     return {w for w in words if len(w) >= 2 and w not in stop}
 
 def search_tennispro_products(query_text):
@@ -127,10 +128,46 @@ def search_tennispro_products(query_text):
     try:
         raw = fetch_text(suggest_url)
         data = json.loads(raw)
-        return data.get("resources", {}).get("results", {}).get("products", [])
+        products = data.get("resources", {}).get("results", {}).get("products", [])
+        if products:
+            return products
     except Exception as e:
         print(f"Zoekfout op tennispro.nl voor '{query_text}': {e}")
-    return []
+
+    # Terugval op reguliere Shopify zoekpagina als suggest.json niets geeft
+    try:
+        search_html = fetch_text(f"{TENNISPRO_NL}/search?q={query}&type=product")
+        handles = re.findall(r'/products/([a-z0-9-]+)', search_html, re.IGNORECASE)
+        seen = set()
+        fallback = []
+        for h in handles:
+            if h not in seen:
+                seen.add(h)
+                fallback.append({"handle": h, "title": h.replace("-", " ")})
+                if len(fallback) >= 6:
+                    break
+        return fallback
+    except Exception:
+        return []
+
+def build_title_queries(page_title):
+    if not page_title:
+        return []
+    queries = []
+    # 1. Zonder haakjes zoals (270 GR) of (200m)
+    q1 = re.sub(r"\([^)]*\)", " ", page_title)
+    q1 = re.sub(r"\b(\d+)R\b", r"\1 Rackets", q1, flags=re.IGNORECASE)
+    q1 = re.sub(r"\b(onbesnaard|besnaard)\b", " ", q1, flags=re.IGNORECASE)
+    q1 = re.sub(r"\s+", " ", q1).strip()
+    if q1:
+        queries.append(q1)
+
+    # 2. Ook zonder kleurnaam achteraan (bijv. "Tennispro Tour Ace Spin 200m")
+    q2 = re.sub(r"\b(grijs|zwart|wit|blauw|rood|geel|groen|oranje|roze)\b$", "", q1, flags=re.IGNORECASE).strip()
+    if q2 and q2 not in queries:
+        queries.append(q2)
+
+    return queries
 
 def find_best_tennispro_handle(base_ref, full_sku, page_title):
     expected_words = title_words(page_title)
@@ -147,12 +184,9 @@ def find_best_tennispro_handle(base_ref, full_sku, page_title):
                 if not expected_words or len(expected_words & p_words) >= 1:
                     return h
 
-    # 2. Zoek daarna op de opgeschoonde volledige producttitel
-    if page_title:
-        clean_title = re.sub(r"\([^)]*\)", " ", page_title)
-        clean_title = re.sub(r"\b(\d+)R\b", r"\1 Rackets", clean_title, flags=re.IGNORECASE)
-        clean_title = re.sub(r"\s+", " ", clean_title).strip()
-        products = search_tennispro_products(clean_title)
+    # 2. Zoek op opgeschoonde producttitel(s)
+    for q_title in build_title_queries(page_title):
+        products = search_tennispro_products(q_title)
         best_handle = None
         best_score = -1
         for p in products:
@@ -164,6 +198,14 @@ def find_best_tennispro_handle(base_ref, full_sku, page_title):
             overlap = len(expected_words & p_words)
             if ("jr" in expected_words) != ("jr" in p_words or "junior" in p_words):
                 overlap -= 5
+            if ("lite" in expected_words) != ("lite" in p_words):
+                overlap -= 3
+            if ("team" in expected_words) != ("team" in p_words):
+                overlap -= 3
+            if ("rough" in expected_words) != ("rough" in p_words):
+                overlap -= 4
+            if ("spin" in expected_words) != ("spin" in p_words):
+                overlap -= 4
             if ("200m" in page_title.lower()) and ("200" in p_title.lower()):
                 overlap += 2
             if overlap > best_score:
@@ -180,14 +222,17 @@ def extract_variant_stock_counts(html, variants):
         vid = str(v.get("id", ""))
         if not vid:
             continue
-        m = re.search(
-            rf'\{{[^{{}}]*"id"\s*:\s*{vid}\b[^{{}}]*"(?:inventory_quantity|inventoryQuantity|quantity)"\s*:\s*"?(\d+)"?[^{{}}]*\}}',
-            html,
-            re.IGNORECASE
-        )
-        if m:
-            qty = int(m.group(1))
-            variant_counts[vid] = min(qty, MAX_ZICHTBAAR_AANTAL) if qty > 0 else 0
+        # Zoek zowel voor als na "id" naar inventory_quantity / quantity in hetzelfde variant-object
+        patterns = [
+            rf'\{{[^{{}}]*"id"\s*:\s*{vid}\b[^{{}}]*"(?:inventory_quantity|inventoryQuantity|quantity)"\s*:\s*"?(-?\d+)"?[^{{}}]*\}}',
+            rf'\{{[^{{}}]*"(?:inventory_quantity|inventoryQuantity|quantity)"\s*:\s*"?(-?\d+)"?[^{{}}]*"id"\s*:\s*{vid}\b[^{{}}]*\}}'
+        ]
+        for pat in patterns:
+            m = re.search(pat, html, re.IGNORECASE)
+            if m:
+                qty = int(m.group(1))
+                variant_counts[vid] = min(qty, MAX_ZICHTBAAR_AANTAL) if qty > 0 else 0
+                break
     return variant_counts
 
 def check_shopify_product(handle):
@@ -216,7 +261,6 @@ def build_status_object(is_avail, count):
     return {"status": "green", "text": "Op voorraad", "count": count}
 
 def normalize_suffix_variants(text):
-    """Geeft alle mogelijke variant-suffixen terug (bijv. ['125', '1.25', '1_25'] of ['2', 'l2'])."""
     t = text.strip().lower()
     m_grip = re.search(r"\bl([0-5])\b", t)
     if m_grip:
@@ -240,7 +284,6 @@ def main():
     for url in urls:
         title, found_skus, is_product_page = extract_page_info(url)
         if not found_skus and is_product_page and title:
-            # Zorg dat productpagina's zonder leesbare SKU ook op titel worden meegenomen
             found_skus = [f"TITLE_{slugify(title)}"]
 
         for sku in found_skus:
@@ -269,13 +312,10 @@ def main():
         variants, variant_counts = check_shopify_product(handle) if handle else ([], {})
 
         if not handle or not variants:
-            print(f"   Niet gevonden op tennispro.nl: {base_ref} ({page_title})")
-            for sku in sku_list:
-                results[f"auto_{slugify(sku)}"] = {"status": "red", "text": "Niet op voorraad", "count": 0}
+            print(f"   NIET GEMATCHT op tennispro.nl: {base_ref} ({page_title})")
             continue
 
         print(f"   Match: {base_ref} ({page_title[:35]}) -> {handle} ({len(variants)} var)")
-        found_keys_for_base = set()
         clean_handle = slugify(handle)
         clean_base = slugify(base_ref)
         clean_title_key = f"title_{slugify(page_title)}" if page_title else ""
@@ -292,30 +332,17 @@ def main():
             if v_sku:
                 k = f"{clean_handle}_{slugify(v_sku)}"
                 results[k] = status_obj
-                found_keys_for_base.add(k)
 
             suffixes = normalize_suffix_variants(v_title)
             if v_title.lower() == "default title" or len(variants) == 1:
                 for prefix in filter(None, [clean_base, clean_title_key]):
-                    k_base = f"{clean_handle}_{prefix}"
-                    results[k_base] = status_obj
-                    found_keys_for_base.add(k_base)
+                    results[f"{clean_handle}_{prefix}"] = status_obj
                 for sku in sku_list:
-                    k_full = f"{clean_handle}_{slugify(sku)}"
-                    results[k_full] = status_obj
-                    found_keys_for_base.add(k_full)
+                    results[f"{clean_handle}_{slugify(sku)}"] = status_obj
             else:
                 for suf in suffixes:
                     for prefix in filter(None, [clean_base, clean_title_key]):
-                        k = f"{clean_handle}_{prefix}_{suf}"
-                        results[k] = status_obj
-                        found_keys_for_base.add(k)
-
-        for sku in sku_list:
-            clean_sku = slugify(sku)
-            already_covered = any(clean_sku in k for k in found_keys_for_base)
-            if not already_covered:
-                results[f"auto_{clean_sku}"] = {"status": "red", "text": "Niet op voorraad", "count": 0}
+                        results[f"{clean_handle}_{prefix}_{suf}"] = status_obj
 
         time.sleep(0.2)
 
