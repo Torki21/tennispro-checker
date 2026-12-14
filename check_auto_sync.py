@@ -52,26 +52,29 @@ def get_jouwweb_product_urls():
     return sorted(urls)
 
 def is_valid_sku(val):
-    if not val or len(val) < 4 or len(val) > 30:
+    if not val or len(val) < 4 or len(val) > 35:
         return False
     low = val.lower()
-    if low in {"staat", "none", "null", "true", "false", "meer"}:
+    if low in {"staat", "none", "null", "true", "false", "meer", "ontdek", "bekijk", "bestel"}:
         return False
     if val.startswith(".") or "tolowercase" in low:
         return False
     return bool(re.match(r"^[A-Za-z0-9][A-Za-z0-9._-]*$", val))
 
+def slugify(text):
+    return re.sub(r"[^a-z0-9]+", "_", (text or "").lower()).strip("_")
+
 def extract_page_info(page_url):
     try:
         raw_html = fetch_text(page_url)
     except Exception:
-        return "", []
+        return "", [], False
 
-    # Verwijder alle <script> en <style> blokken zodat onze eigen JS-code nooit gematcht wordt
+    # Controleer of het echt een productpagina is (heeft winkelwagenknop, prijs of /product/ in URL)
+    is_product_page = ("/product/" in page_url.lower()) or ("in winkelwagen" in raw_html.lower())
+
     no_scripts = re.sub(r"<script\b[^>]*>.*?</script>", " ", raw_html, flags=re.DOTALL | re.IGNORECASE)
     no_scripts = re.sub(r"<style\b[^>]*>.*?</style>", " ", no_scripts, flags=re.DOTALL | re.IGNORECASE)
-
-    # Zet HTML entities (&quot; enz.) om naar normale tekens zodat JouwWeb data-attributen leesbaar worden
     decoded_html = html_lib.unescape(no_scripts)
 
     title = ""
@@ -80,15 +83,23 @@ def extract_page_info(page_url):
         title = re.sub(r"<[^>]+>", " ", m_h1.group(1))
         title = re.sub(r"\s+", " ", title).strip()
 
+    # Fallback titel uit <title> als <h1> te kort is (zoals "GEN9 (270 GR)" of "Rough 200m")
+    m_title = re.search(r"<title[^>]*>(.*?)</title>", decoded_html, re.DOTALL | re.IGNORECASE)
+    if m_title:
+        doc_title = re.sub(r"<[^>]+>", " ", m_title.group(1))
+        doc_title = re.split(r"\|| - ", doc_title)[0]
+        doc_title = re.sub(r"\s+", " ", doc_title).strip()
+        if len(doc_title) > len(title):
+            title = doc_title
+
     clean_text = re.sub(r"<[^>]+>", " ", decoded_html)
     clean_text = re.sub(r"\s+", " ", clean_text)
 
     found_skus = set()
-
     attr_patterns = [
-        r'["\'](?:sku|articleNumber|article_number|productNumber|product_number)["\']\s*:\s*["\']([A-Za-z0-9._-]{4,30})["\']',
-        r'data-(?:sku|article-number|product-number)=["\']([A-Za-z0-9._-]{4,30})["\']',
-        r'Artikelnummer\s*:?\s*([A-Za-z0-9._-]{4,30})'
+        r'["\'](?:sku|articleNumber|article_number|productNumber|product_number|code|reference)["\']\s*:\s*["\']([A-Za-z0-9._-]{4,35})["\']',
+        r'data-(?:sku|article-number|product-number)=["\']([A-Za-z0-9._-]{4,35})["\']',
+        r'Artikelnummer\s*:?\s*([A-Za-z0-9._-]{4,35})'
     ]
 
     for pat in attr_patterns:
@@ -101,18 +112,18 @@ def extract_page_info(page_url):
             if is_valid_sku(cand):
                 found_skus.add(cand)
 
-    return title, sorted(found_skus)
+    return title, sorted(found_skus), is_product_page
 
 def title_words(text):
     words = re.findall(r"[a-z0-9]+", (text or "").lower())
-    stop = {"racket", "tennisracket", "tennistas", "tas", "snaar", "tennissnaar", "gr", "de", "het", "een"}
+    stop = {"racket", "tennisracket", "tennistas", "tas", "snaar", "tennissnaar", "rol", "gr", "de", "het", "een", "200m", "12m"}
     return {w for w in words if len(w) >= 2 and w not in stop}
 
 def search_tennispro_products(query_text):
     if not query_text or len(query_text.strip()) < 3:
         return []
     query = urllib.parse.quote(query_text.strip())
-    suggest_url = f"{TENNISPRO_NL}/search/suggest.json?q={query}&resources[type]=product&resources[limit]=8"
+    suggest_url = f"{TENNISPRO_NL}/search/suggest.json?q={query}&resources[type]=product&resources[limit]=10"
     try:
         raw = fetch_text(suggest_url)
         data = json.loads(raw)
@@ -124,9 +135,9 @@ def search_tennispro_products(query_text):
 def find_best_tennispro_handle(base_ref, full_sku, page_title):
     expected_words = title_words(page_title)
 
-    # 1. Zoek eerst op volledige SKU of basisreferentie (zoals TAR-BOB-SI-120 of 101572)
+    # 1. Zoek eerst op volledige SKU of basisreferentie
     for candidate in [full_sku, base_ref]:
-        if candidate and len(candidate) >= 4:
+        if candidate and len(candidate) >= 4 and not candidate.startswith("TITLE_"):
             products = search_tennispro_products(candidate)
             for p in products:
                 h = p.get("handle")
@@ -136,7 +147,7 @@ def find_best_tennispro_handle(base_ref, full_sku, page_title):
                 if not expected_words or len(expected_words & p_words) >= 1:
                     return h
 
-    # 2. Zoek daarna op de opgeschoonde producttitel van JouwWeb
+    # 2. Zoek daarna op de opgeschoonde volledige producttitel
     if page_title:
         clean_title = re.sub(r"\([^)]*\)", " ", page_title)
         clean_title = re.sub(r"\b(\d+)R\b", r"\1 Rackets", clean_title, flags=re.IGNORECASE)
@@ -153,6 +164,8 @@ def find_best_tennispro_handle(base_ref, full_sku, page_title):
             overlap = len(expected_words & p_words)
             if ("jr" in expected_words) != ("jr" in p_words or "junior" in p_words):
                 overlap -= 5
+            if ("200m" in page_title.lower()) and ("200" in p_title.lower()):
+                overlap += 2
             if overlap > best_score:
                 best_score = overlap
                 best_handle = h
@@ -202,15 +215,19 @@ def build_status_object(is_avail, count):
         return {"status": "orange", "text": f"Nog {count} op voorraad", "count": count}
     return {"status": "green", "text": "Op voorraad", "count": count}
 
-def normalize_suffix(text):
+def normalize_suffix_variants(text):
+    """Geeft alle mogelijke variant-suffixen terug (bijv. ['125', '1.25', '1_25'] of ['2', 'l2'])."""
     t = text.strip().lower()
     m_grip = re.search(r"\bl([0-5])\b", t)
     if m_grip:
-        return f"l{m_grip.group(1)}"
+        g = m_grip.group(1)
+        return [g, f"l{g}"]
     m_gauge = re.search(r"\b([0-2])[.,](\d{2})\b", t)
     if m_gauge:
-        return f"{m_gauge.group(1)}{m_gauge.group(2)}"
-    return re.sub(r"[^a-z0-9]+", "_", t).strip("_")
+        a, b = m_gauge.group(1), m_gauge.group(2)
+        return [f"{a}{b}", f"{a}.{b}", f"{a}_{b}"]
+    s = slugify(t)
+    return [s] if s else []
 
 def main():
     results = {}
@@ -220,19 +237,18 @@ def main():
     print(f"   {len(urls)} pagina's gevonden.")
 
     base_items = {}
-    printed_samples = 0
     for url in urls:
-        title, found_skus = extract_page_info(url)
-        if found_skus and printed_samples < 8:
-            print(f"   Product gevonden: {title} -> {found_skus}")
-            printed_samples += 1
+        title, found_skus, is_product_page = extract_page_info(url)
+        if not found_skus and is_product_page and title:
+            # Zorg dat productpagina's zonder leesbare SKU ook op titel worden meegenomen
+            found_skus = [f"TITLE_{slugify(title)}"]
+
         for sku in found_skus:
-            # Splits alleen het laatste variantdeel (-1, -2, -120, -125, -CARTON) af zodat TAR-BOB-SI-120 -> TAR-BOB-SI blijft
             m = re.match(r"^([A-Za-z0-9-]+?)(?:[-_]([0-9]{1,3}|CARTON|DOOS))?$", sku, re.IGNORECASE)
             base = m.group(1) if m else sku
             entry = base_items.setdefault(base, {"skus": set(), "title": title})
             entry["skus"].add(sku)
-            if title and not entry["title"]:
+            if title and len(title) > len(entry["title"]):
                 entry["title"] = title
         time.sleep(0.1)
 
@@ -240,7 +256,7 @@ def main():
         print("WAARSCHUWING: 0 producten gevonden op tennisprogent.be.")
         return
 
-    print(f"2. {len(base_items)} unieke basisreferenties vergelijken met tennispro.nl...")
+    print(f"2. {len(base_items)} unieke producten/referenties vergelijken met tennispro.nl...")
     for base_ref, info in base_items.items():
         sku_list = sorted(info["skus"])
         page_title = info["title"]
@@ -253,60 +269,51 @@ def main():
         variants, variant_counts = check_shopify_product(handle) if handle else ([], {})
 
         if not handle or not variants:
-            print(f"   Niet gevonden op tennispro.nl: {base_ref} ({page_title}) -> Niet op voorraad")
+            print(f"   Niet gevonden op tennispro.nl: {base_ref} ({page_title})")
             for sku in sku_list:
-                clean_sku = re.sub(r"[^a-z0-9]+", "_", sku.lower()).strip("_")
-                results[f"auto_{clean_sku}"] = {"status": "red", "text": "Niet op voorraad", "count": 0}
+                results[f"auto_{slugify(sku)}"] = {"status": "red", "text": "Niet op voorraad", "count": 0}
             continue
 
-        print(f"   Match gevonden: {base_ref} -> {handle} ({len(variants)} varianten)")
+        print(f"   Match: {base_ref} ({page_title[:35]}) -> {handle} ({len(variants)} var)")
         found_keys_for_base = set()
-        clean_handle = re.sub(r"[^a-z0-9]+", "_", handle.lower()).strip("_")
-        clean_base = re.sub(r"[^a-z0-9]+", "_", base_ref.lower()).strip("_")
+        clean_handle = slugify(handle)
+        clean_base = slugify(base_ref)
+        clean_title_key = f"title_{slugify(page_title)}" if page_title else ""
 
         for v in variants:
             vid = str(v.get("id", ""))
             is_avail = bool(v.get("available", False))
             count = variant_counts.get(vid)
-
             status_obj = build_status_object(is_avail, count)
 
             v_title = v.get("title", "") or ""
             v_sku = (v.get("sku") or "").strip()
 
             if v_sku:
-                clean_v_sku = re.sub(r"[^a-z0-9]+", "_", v_sku.lower()).strip("_")
-                k = f"{clean_handle}_{clean_v_sku}"
+                k = f"{clean_handle}_{slugify(v_sku)}"
                 results[k] = status_obj
                 found_keys_for_base.add(k)
 
-            suffix = normalize_suffix(v_title)
+            suffixes = normalize_suffix_variants(v_title)
             if v_title.lower() == "default title" or len(variants) == 1:
-                k_base = f"{clean_handle}_{clean_base}"
-                results[k_base] = status_obj
-                found_keys_for_base.add(k_base)
+                for prefix in filter(None, [clean_base, clean_title_key]):
+                    k_base = f"{clean_handle}_{prefix}"
+                    results[k_base] = status_obj
+                    found_keys_for_base.add(k_base)
                 for sku in sku_list:
-                    clean_sku = re.sub(r"[^a-z0-9]+", "_", sku.lower()).strip("_")
-                    k_full = f"{clean_handle}_{clean_sku}"
+                    k_full = f"{clean_handle}_{slugify(sku)}"
                     results[k_full] = status_obj
                     found_keys_for_base.add(k_full)
             else:
-                m_l = re.match(r"^l([0-5])$", suffix)
-                if m_l:
-                    grip_num = m_l.group(1)
-                    k1 = f"{clean_handle}_{clean_base}_{grip_num}"
-                    k2 = f"{clean_handle}_{clean_base}_l{grip_num}"
-                    results[k1] = status_obj
-                    results[k2] = status_obj
-                    found_keys_for_base.update([k1, k2])
-                elif suffix:
-                    k = f"{clean_handle}_{clean_base}_{suffix}"
-                    results[k] = status_obj
-                    found_keys_for_base.add(k)
+                for suf in suffixes:
+                    for prefix in filter(None, [clean_base, clean_title_key]):
+                        k = f"{clean_handle}_{prefix}_{suf}"
+                        results[k] = status_obj
+                        found_keys_for_base.add(k)
 
         for sku in sku_list:
-            clean_sku = re.sub(r"[^a-z0-9]+", "_", sku.lower()).strip("_")
-            already_covered = any(k.endswith(f"_{clean_sku}") for k in found_keys_for_base)
+            clean_sku = slugify(sku)
+            already_covered = any(clean_sku in k for k in found_keys_for_base)
             if not already_covered:
                 results[f"auto_{clean_sku}"] = {"status": "red", "text": "Niet op voorraad", "count": 0}
 
