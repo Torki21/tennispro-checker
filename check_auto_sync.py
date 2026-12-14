@@ -128,34 +128,26 @@ def find_best_tennispro_handle(base_ref, full_sku, page_title):
     return None
 
 def extract_variant_stock_counts(html, variants):
+    """Leest uitsluitend het exacte voorraadaantal per specifieke variant-ID uit het thema-JSON."""
     variant_counts = {}
     for v in variants:
         vid = str(v.get("id", ""))
         if not vid:
             continue
-        found_nums = []
-        for m in re.finditer(rf'"id"\s*:\s*{vid}\b.{{0,450}}?"(?:inventory_quantity|inventoryQuantity|quantity|stock)"\s*:\s*"?(\d+\+?)"?', html, re.DOTALL | re.IGNORECASE):
-            raw_val = m.group(1).replace("+", "")
-            found_nums.append(int(raw_val))
-        if found_nums:
-            variant_counts[vid] = min(max(found_nums), MAX_ZICHTBAAR_AANTAL)
+        # Zoek strikt binnen hetzelfde JSON-object van deze variant (geen } ertussen)
+        m = re.search(
+            rf'\{{[^{{}}]*"id"\s*:\s*{vid}\b[^{{}}]*"(?:inventory_quantity|inventoryQuantity|quantity)"\s*:\s*"?(\d+)"?[^{{}}]*\}}',
+            html,
+            re.IGNORECASE
+        )
+        if m:
+            qty = int(m.group(1))
+            if qty > 0:
+                variant_counts[vid] = min(qty, MAX_ZICHTBAAR_AANTAL)
+            else:
+                variant_counts[vid] = 0
 
-    clean_text = re.sub(r"<[^>]+>", " ", html).replace("&nbsp;", " ")
-    clean_text = re.sub(r"\s+", " ", clean_text)
-
-    page_nums = []
-    patterns = [
-        r"(?:Nog\s*(?:maar)?|Slechts|Laatste|Only)\s*(\d+\+?)\s*(?:op\s*voorraad|stuks|in\s*stock|left)",
-        r"(?:Available\s*stock|Stock|Voorraad)\s*:?\s*(\d+\+?)",
-        r"(\d+\+?)\s*(?:op\s*voorraad|in\s*stock|disponibles?)"
-    ]
-    for pat in patterns:
-        for m in re.finditer(pat, clean_text, re.IGNORECASE):
-            raw_val = m.group(1).replace("+", "")
-            page_nums.append(int(raw_val))
-
-    page_max = min(max(page_nums), MAX_ZICHTBAAR_AANTAL) if page_nums else None
-    return variant_counts, page_max
+    return variant_counts
 
 def check_shopify_product(handle):
     js_url = f"{TENNISPRO_NL}/products/{handle}.js"
@@ -165,29 +157,26 @@ def check_shopify_product(handle):
         variants = data.get("variants", [])
     except Exception as e:
         print(f"Kon {js_url} niet ophalen: {e}")
-        return [], {}, None
+        return [], {}
 
     try:
         html = fetch_text(html_url)
-        variant_counts, page_max = extract_variant_stock_counts(html, variants)
+        variant_counts = extract_variant_stock_counts(html, variants)
     except Exception:
-        variant_counts, page_max = {}, None
+        variant_counts = {}
 
-    return variants, variant_counts, page_max
+    return variants, variant_counts
 
 def build_status_object(is_avail, count):
     if not is_avail or count == 0:
         return {"status": "red", "text": "Niet op voorraad", "count": 0}
-    if count is not None:
-        capped = min(count, MAX_ZICHTBAAR_AANTAL)
-        if 1 <= capped <= 3:
-            return {"status": "orange", "text": f"Nog {capped} op voorraad", "count": capped}
-        return {"status": "green", "text": f"Op voorraad ({capped} stuks)", "count": capped}
-    return {"status": "green", "text": "Op voorraad", "count": None}
+    if count is not None and 1 <= count <= 3:
+        return {"status": "orange", "text": f"Nog {count} op voorraad", "count": count}
+    return {"status": "green", "text": "Op voorraad", "count": count}
 
 def normalize_suffix(text):
     t = text.strip().lower()
-    m_grip = re.search(r"\bl([1-5])\b", t)
+    m_grip = re.search(r"\bl([0-5])\b", t)
     if m_grip:
         return f"l{m_grip.group(1)}"
     m_gauge = re.search(r"\b([0-2])[.,](\d{2})\b", t)
@@ -231,7 +220,7 @@ def main():
             continue
 
         handle = find_best_tennispro_handle(base_ref, sample_sku, page_title)
-        variants, variant_counts, page_max = check_shopify_product(handle) if handle else ([], {}, None)
+        variants, variant_counts = check_shopify_product(handle) if handle else ([], {})
 
         if not handle or not variants:
             print(f"   Niet gevonden op tennispro.nl: {base_ref} ({page_title}) -> Niet op voorraad")
@@ -250,8 +239,6 @@ def main():
             vid = str(v.get("id", ""))
             is_avail = bool(v.get("available", False))
             count = variant_counts.get(vid)
-            if count is None and len(variants) == 1:
-                count = page_max
 
             status_obj = build_status_object(is_avail, count)
 
@@ -276,7 +263,7 @@ def main():
                     results[k_full] = status_obj
                     found_keys_for_base.add(k_full)
             else:
-                m_l = re.match(r"^l([1-5])$", suffix)
+                m_l = re.match(r"^l([0-5])$", suffix)
                 if m_l:
                     grip_num = m_l.group(1)
                     k1 = f"{clean_handle}_{base_ref.lower()}_{grip_num}"
