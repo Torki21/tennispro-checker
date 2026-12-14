@@ -54,7 +54,10 @@ def get_jouwweb_product_urls():
 def is_valid_sku(val):
     if not val or len(val) < 4 or len(val) > 30:
         return False
-    if val.startswith(".") or "tolowercase" in val.lower():
+    low = val.lower()
+    if low in {"staat", "none", "null", "true", "false", "meer"}:
+        return False
+    if val.startswith(".") or "tolowercase" in low:
         return False
     return bool(re.match(r"^[A-Za-z0-9][A-Za-z0-9._-]*$", val))
 
@@ -82,7 +85,6 @@ def extract_page_info(page_url):
 
     found_skus = set()
 
-    # 1. Zoek SKU / articleNumber in gedecodeerde HTML-attributen (zoals data-product / data-variants)
     attr_patterns = [
         r'["\'](?:sku|articleNumber|article_number|productNumber|product_number)["\']\s*:\s*["\']([A-Za-z0-9._-]{4,30})["\']',
         r'data-(?:sku|article-number|product-number)=["\']([A-Za-z0-9._-]{4,30})["\']',
@@ -122,6 +124,19 @@ def search_tennispro_products(query_text):
 def find_best_tennispro_handle(base_ref, full_sku, page_title):
     expected_words = title_words(page_title)
 
+    # 1. Zoek eerst op volledige SKU of basisreferentie (zoals TAR-BOB-SI-120 of 101572)
+    for candidate in [full_sku, base_ref]:
+        if candidate and len(candidate) >= 4:
+            products = search_tennispro_products(candidate)
+            for p in products:
+                h = p.get("handle")
+                p_words = title_words(p.get("title", ""))
+                if not h:
+                    continue
+                if not expected_words or len(expected_words & p_words) >= 1:
+                    return h
+
+    # 2. Zoek daarna op de opgeschoonde producttitel van JouwWeb
     if page_title:
         clean_title = re.sub(r"\([^)]*\)", " ", page_title)
         clean_title = re.sub(r"\b(\d+)R\b", r"\1 Rackets", clean_title, flags=re.IGNORECASE)
@@ -144,16 +159,6 @@ def find_best_tennispro_handle(base_ref, full_sku, page_title):
         if best_handle and best_score >= 2:
             return best_handle
 
-    for candidate in [full_sku, base_ref]:
-        if candidate and len(candidate) >= 4:
-            products = search_tennispro_products(candidate)
-            for p in products:
-                h = p.get("handle")
-                p_words = title_words(p.get("title", ""))
-                if not h:
-                    continue
-                if not expected_words or len(expected_words & p_words) >= 1:
-                    return h
     return None
 
 def extract_variant_stock_counts(html, variants):
@@ -221,7 +226,7 @@ def main():
         if found_skus and printed_samples < 8:
             print(f"   Product gevonden: {title} -> {found_skus}")
             printed_samples += 1
-      for sku in found_skus:
+        for sku in found_skus:
             # Splits alleen het laatste variantdeel (-1, -2, -120, -125, -CARTON) af zodat TAR-BOB-SI-120 -> TAR-BOB-SI blijft
             m = re.match(r"^([A-Za-z0-9-]+?)(?:[-_]([0-9]{1,3}|CARTON|DOOS))?$", sku, re.IGNORECASE)
             base = m.group(1) if m else sku
@@ -256,6 +261,8 @@ def main():
 
         print(f"   Match gevonden: {base_ref} -> {handle} ({len(variants)} varianten)")
         found_keys_for_base = set()
+        clean_handle = re.sub(r"[^a-z0-9]+", "_", handle.lower()).strip("_")
+        clean_base = re.sub(r"[^a-z0-9]+", "_", base_ref.lower()).strip("_")
 
         for v in variants:
             vid = str(v.get("id", ""))
@@ -266,7 +273,6 @@ def main():
 
             v_title = v.get("title", "") or ""
             v_sku = (v.get("sku") or "").strip()
-            clean_handle = re.sub(r"[^a-z0-9]+", "_", handle.lower()).strip("_")
 
             if v_sku:
                 clean_v_sku = re.sub(r"[^a-z0-9]+", "_", v_sku.lower()).strip("_")
@@ -276,7 +282,7 @@ def main():
 
             suffix = normalize_suffix(v_title)
             if v_title.lower() == "default title" or len(variants) == 1:
-                k_base = f"{clean_handle}_{base_ref.lower()}"
+                k_base = f"{clean_handle}_{clean_base}"
                 results[k_base] = status_obj
                 found_keys_for_base.add(k_base)
                 for sku in sku_list:
@@ -288,13 +294,13 @@ def main():
                 m_l = re.match(r"^l([0-5])$", suffix)
                 if m_l:
                     grip_num = m_l.group(1)
-                    k1 = f"{clean_handle}_{base_ref.lower()}_{grip_num}"
-                    k2 = f"{clean_handle}_{base_ref.lower()}_l{grip_num}"
+                    k1 = f"{clean_handle}_{clean_base}_{grip_num}"
+                    k2 = f"{clean_handle}_{clean_base}_l{grip_num}"
                     results[k1] = status_obj
                     results[k2] = status_obj
                     found_keys_for_base.update([k1, k2])
                 elif suffix:
-                    k = f"{clean_handle}_{base_ref.lower()}_{suffix}"
+                    k = f"{clean_handle}_{clean_base}_{suffix}"
                     results[k] = status_obj
                     found_keys_for_base.add(k)
 
