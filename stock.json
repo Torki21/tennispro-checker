@@ -1,4 +1,34 @@
 {
+  "auto_title_tennis_padel_padel_aanbiedingen": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_head_tennis_aanbiedingen": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_solden_aanbiedingen": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennispro_tour_koker_met_4_tennisballen_352400021": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_koker_met_4_tennisballen_title_tennisballen_van_topmerken": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_baanmateriaal": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
   "tennismachine_tournament_pack_1_doos_van_72_slinger_dunlop_fort_tr_plus_ballen_340100152": {
     "status": "green",
     "text": "Op voorraad",
@@ -9,7 +39,17 @@
     "text": "Op voorraad",
     "count": null
   },
+  "tennismachine_tournament_pack_1_doos_van_72_slinger_dunlop_fort_tr_plus_ballen_title_slingerbag_tennis_toernooipakket_doos_72_ballen_dunlop_fort_tr_plus": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "tennismachine_tournament_pack_1_doos_van_72_slinger_dunlop_fort_tr_plus_ballen_r10050a": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennismachine_tournament_pack_1_doos_van_72_slinger_dunlop_fort_tr_plus_ballen_title_slingerbag_tennis_grand_slam_pakket_doos_72_ballen_dunlop_fort_xtra_life_drukloos": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -24,12 +64,22 @@
     "text": "Op voorraad",
     "count": null
   },
+  "standaardoptie_voor_cb14pro_cb10pro_cb10_title_tennispro_voet_voor_cb10_cb10_pro_cb14_pro": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "elektronische_bespanmachine_cb_14_pro_33010009": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
   },
   "elektronische_bespanmachine_cb_14_pro_cb14pro": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "elektronische_bespanmachine_cb_14_pro_title_tennispro_cb14pro_elektronische_bespanmachine": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -44,6 +94,11 @@
     "text": "Niet op voorraad",
     "count": 0
   },
+  "elektronische_snaarbespanmachine_cb_20_met_standaard_title_tennispro_cb_20_elektronische_bespanmachine_met_voet": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
   "elektronische_snaarbespanmachine_cb_26_zonder_standaard_330100022": {
     "status": "green",
     "text": "Op voorraad",
@@ -53,6 +108,16 @@
     "status": "green",
     "text": "Op voorraad",
     "count": null
+  },
+  "elektronische_snaarbespanmachine_cb_26_zonder_standaard_title_tennispro_cb_26_elektronische_bespanmachine": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_uitleg_technische_kenmerken_rackets": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "babolat_ballenmand_voor_72_ballen_360100013": {
     "status": "green",
@@ -64,12 +129,22 @@
     "text": "Op voorraad",
     "count": null
   },
+  "babolat_ballenmand_voor_72_ballen_title_babolat_ballenmand_72_ballen": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "babolat_ballentas_capaciteit_120_ballen_360100009": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
   },
   "babolat_ballentas_capaciteit_120_ballen_730012": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_ballentas_capaciteit_120_ballen_title_babolat_ballentas_120_ballen": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -89,7 +164,17 @@
     "text": "Op voorraad",
     "count": null
   },
+  "bullpadel_ballenverzamelmand_title_bullpadel_ballenmand_op_wielen_100_120_ballen": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "babolat_ballentas_capaciteit_120_ballen_730010": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_ballentas_capaciteit_120_ballen_title_babolat_ballenmand_op_wielen_120_ballen": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -109,12 +194,22 @@
     "text": "Op voorraad",
     "count": null
   },
+  "buis_voor_het_verzamelen_van_babolatballen_title_babolat_pick_up_bal_opraapkoker_15_ballen": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "mand_ballen_oppakken_gamma_pro_plus_110_310400085": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
   },
   "mand_ballen_oppakken_gamma_pro_plus_110_art214": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mand_ballen_oppakken_gamma_pro_plus_110_title_gamma_pro_plus_110_ballenverzamelmand_110_ballen": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -129,12 +224,297 @@
     "text": "Op voorraad",
     "count": null
   },
+  "gamma_whopper_140_ballenverzamelmand_title_gamma_whopper_140_ballenverzamelkorf_140_ballen": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_ballenmachines_onze_vergelijkende_gids": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_100802469": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_title_wilson_pro_staff_rf_roger_federer_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_title_wilson_pro_staff_rf_roger_federer_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_100802470": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_title_wilson_pro_staff_rf_roger_federer_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_title_wilson_pro_staff_rf_roger_federer_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_100802471": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_title_wilson_pro_staff_rf_roger_federer_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_title_wilson_pro_staff_rf_roger_federer_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_100802472": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_title_wilson_pro_staff_rf_roger_federer_4": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wilson_pro_staff_team_classic_tennisracket_280_g_besnaard_title_wilson_pro_staff_rf_roger_federer_l4": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_clubballen_2026_tennis_padel": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_teamkleding_clubmateriaal": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_onze_winkel_in_gent": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_de_parijse_boetiek": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_onze_diensten": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_testrackets_tennis_padel": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_blessurevrij_tennis_padel": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_grips_overgrips_voor_tennis_padel": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_tennisschoenen_padelschoenen": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_tennissnaren_bespanservice": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_tennistassen_rugzakken": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_trillingsdempers_voor_tennis": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_racket_bespannen_in_gent": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_cadeaubon_tennis_padel": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_online_cadeaucheques": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "matching_van_2_rackets_140200011": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "matching_van_2_rackets_title_exclusieve_tennispro_service_matching_tuning_van_rackets": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_tennispro_gent": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_231404639": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_title_mizuno_neo_ace_white_insignia_blue_orange_topschoen_voor_snelheid_demping_en_stabiliteit_wit_41": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_231404640": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_title_mizuno_neo_ace_white_insignia_blue_orange_topschoen_voor_snelheid_demping_en_stabiliteit_wit_42": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_231404641": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_title_mizuno_neo_ace_white_insignia_blue_orange_topschoen_voor_snelheid_demping_en_stabiliteit_wit_42_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_231404642": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_title_mizuno_neo_ace_white_insignia_blue_orange_topschoen_voor_snelheid_demping_en_stabiliteit_wit_43": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_231404643": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_title_mizuno_neo_ace_white_insignia_blue_orange_topschoen_voor_snelheid_demping_en_stabiliteit_wit_44": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_231404644": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_title_mizuno_neo_ace_white_insignia_blue_orange_topschoen_voor_snelheid_demping_en_stabiliteit_wit_44_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_231404645": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_title_mizuno_neo_ace_white_insignia_blue_orange_topschoen_voor_snelheid_demping_en_stabiliteit_wit_45": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_231404646": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_title_mizuno_neo_ace_white_insignia_blue_orange_topschoen_voor_snelheid_demping_en_stabiliteit_wit_46": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_231404648": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "mizuno_neo_ace_schoenen_voor_gravel_title_mizuno_neo_ace_white_insignia_blue_orange_topschoen_voor_snelheid_demping_en_stabiliteit_wit_47": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_onze_merken": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_adidas_onze_merken": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_hulp_nodig": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_jobs_bij_tennispro_gent": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "pak_met_2_kokers_van_3_head_padel_pro_s_ballen_730100038": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "pak_met_2_kokers_van_3_head_padel_pro_s_ballen_title_padel_rackets_schoenen_ballen": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "doos_met_24_kokers_van_3_padelballen_head_pro_730100030": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
   },
   "doos_met_24_kokers_van_3_padelballen_head_pro_540203": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "doos_met_24_kokers_van_3_padelballen_head_pro_title_padel_pro_doos_met_24_tubes_ballen": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -154,6 +534,11 @@
     "text": "Op voorraad",
     "count": null
   },
+  "tube_met_3_head_padel_pro_s_ballen_title_padel_pro_s_doos_met_24_tubes": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "tube_met_3_head_padel_pro_s_ballen_540303_carton": {
     "status": "green",
     "text": "Op voorraad",
@@ -169,10 +554,155 @@
     "text": "Op voorraad",
     "count": null
   },
+  "doos_met_8_verpakkingen_van_3_kokers_met_3_head_padelballen_title_padel_doos_met_8_pakken_van_3_tubes_3_ballen": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "doos_met_8_verpakkingen_van_3_kokers_met_3_head_padelballen_575651_carton": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
+  },
+  "houten_indoorpickleballset_2_rackets_3_ballen_1_draagtas_370400504": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "houten_indoorpickleballset_2_rackets_3_ballen_1_draagtas_title_pickleball_rackets_ballen_kopen": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228209": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_40": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228210": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_40_5": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228211": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_41_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228212": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_42": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228213": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_42_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228214": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_43_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228215": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_44": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228216": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_44_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228217": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_45": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228218": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_46": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228219": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_46_5": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228220": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_47": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_court_ff3_gravelbaanschoenen_230228221": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_court_ff3_gravelbaanschoenen_title_asics_court_ff_3_gravel_schoenen_wit_48": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "padelracket_bullpadel_vertex_03_light_xseries_710800385": {
     "status": "green",
@@ -180,6 +710,21 @@
     "count": null
   },
   "padelracket_bullpadel_vertex_03_light_xseries_448487": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "padelracket_bullpadel_vertex_03_light_xseries_title_bullpadel_vertex_03_light_xseries_padelracket": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "gripband_babolat_strike_evo_2020_320300473": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "gripband_babolat_strike_evo_2020_title_tweedehands_babolat_evo_strike_290g_kopen": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -194,6 +739,11 @@
     "text": "Op voorraad",
     "count": null
   },
+  "babolat_pure_drive_rh12_new_tennistas_title_babolat_pure_drive_rh12_tennistas_nieuw": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "babolat_pure_drive_rh12_new_tennistas_751233_136": {
     "status": "green",
     "text": "Op voorraad",
@@ -204,7 +754,7 @@
     "text": "Op voorraad",
     "count": null
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_36": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_36": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -214,7 +764,7 @@
     "text": "Op voorraad",
     "count": null
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_36_2_3": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_36_2_3": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -224,7 +774,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_37_1_3": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_37_1_3": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -234,7 +784,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_38": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_38": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -244,7 +794,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_38_2_3": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_38_2_3": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -254,7 +804,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_39_1_3": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_39_1_3": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -264,7 +814,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_40": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_40": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -274,7 +824,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_40_2_3": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_40_2_3": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -284,7 +834,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_41_1_3": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_41_1_3": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -294,7 +844,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_42": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_42": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -304,7 +854,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_42_2_3": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_42_2_3": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -314,7 +864,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_43_1_3": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_43_1_3": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -324,7 +874,7 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_44": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_44": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -334,15 +884,20 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "adidas_barricade_13_damesschoenen_voor_gras_ontdek_wit_44_2_3": {
+  "adidas_barricade_13_damesschoenen_voor_gras_title_adidas_baricade_13_gravel_tennisschoenen_wit_44_2_3": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_ontdek": {
-    "status": "red",
-    "text": "Niet op voorraad",
-    "count": 0
+  "tennispro_cadeaubon_50_99992819": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_cadeaubon_50_title_tennispro_cadeaubon": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "wilson_rf_tournament_rackettas_9r_241500455": {
     "status": "green",
@@ -350,6 +905,11 @@
     "count": null
   },
   "wilson_rf_tournament_rackettas_9r_wr8043301": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_rf_tournament_rackettas_9r_title_wilson_rf_tournament_9r_tennistas": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -364,10 +924,105 @@
     "text": "Op voorraad",
     "count": null
   },
-  "auto_licht": {
+  "wilson_rf_tournament_racketbag_15r_title_wilson_rf_tournament_15r_tennistas": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_sweater_ronde_hals_unisex_navy": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
+  },
+  "sweat_tennispro_uniseks_met_capuchon_full_zip_201901474": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "sweat_tennispro_uniseks_met_capuchon_full_zip_title_sweater_met_capuchon_unisex_navy_marineblauw_xs": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "sweat_tennispro_uniseks_met_capuchon_full_zip_201901475": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "sweat_tennispro_uniseks_met_capuchon_full_zip_title_sweater_met_capuchon_unisex_navy_marineblauw_s": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "sweat_tennispro_uniseks_met_capuchon_full_zip_201901476": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "sweat_tennispro_uniseks_met_capuchon_full_zip_title_sweater_met_capuchon_unisex_navy_marineblauw_m": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "sweat_tennispro_uniseks_met_capuchon_full_zip_201901477": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "sweat_tennispro_uniseks_met_capuchon_full_zip_title_sweater_met_capuchon_unisex_navy_marineblauw_l": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "sweat_tennispro_uniseks_met_capuchon_full_zip_201901478": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "sweat_tennispro_uniseks_met_capuchon_full_zip_title_sweater_met_capuchon_unisex_navy_marineblauw_xl": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_sweater_ronde_hals_unisex_jeans": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_sweater_ronde_hals_unisex_koningsblauw": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_sweater_ronde_hals_unisex_munt": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_joggingbroek_unisex_zwart": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_joggingbroek_unisex_navy": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "babolat_pure_drive_junior_26_lichtblauw_250_gr_besnaarde_racket_100101804": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_drive_junior_26_lichtblauw_250_gr_besnaarde_racket_licht": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_drive_junior_26_lichtblauw_250_gr_besnaarde_racket_title_sportshirt_ronde_hals_junior_unisex_munt": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "lacoste_core_performance_shirt_met_lange_mouwen_202225201": {
     "status": "red",
@@ -375,6 +1030,11 @@
     "count": 0
   },
   "lacoste_core_performance_shirt_met_lange_mouwen_zijdeachtig_wit_s": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "lacoste_core_performance_shirt_met_lange_mouwen_title_t_shirt_ronde_hals_heren_petrol_wit_s": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -389,12 +1049,22 @@
     "text": "Op voorraad",
     "count": null
   },
+  "lacoste_core_performance_shirt_met_lange_mouwen_title_t_shirt_ronde_hals_heren_petrol_wit_m": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "lacoste_core_performance_shirt_met_lange_mouwen_202225203": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
   },
   "lacoste_core_performance_shirt_met_lange_mouwen_zijdeachtig_wit_l": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "lacoste_core_performance_shirt_met_lange_mouwen_title_t_shirt_ronde_hals_heren_petrol_wit_l": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -409,10 +1079,10 @@
     "text": "Op voorraad",
     "count": null
   },
-  "auto_zijdeachtig": {
-    "status": "red",
-    "text": "Niet op voorraad",
-    "count": 0
+  "lacoste_core_performance_shirt_met_lange_mouwen_title_t_shirt_ronde_hals_heren_petrol_wit_xl": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "auto_soepel": {
     "status": "red",
@@ -429,12 +1099,22 @@
     "text": "Op voorraad",
     "count": null
   },
+  "tecnifibre_dames_thermozip_3_4_sleeve_marine_title_sweater_ronde_hals_dames_navy_marineblauw_xs": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "tecnifibre_dames_thermozip_3_4_sleeve_marine_201403712": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
   },
   "tecnifibre_dames_thermozip_3_4_sleeve_marine_comfortabele_marineblauw_s": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tecnifibre_dames_thermozip_3_4_sleeve_marine_title_sweater_ronde_hals_dames_navy_marineblauw_s": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -449,12 +1129,22 @@
     "text": "Niet op voorraad",
     "count": 0
   },
+  "tecnifibre_dames_thermozip_3_4_sleeve_marine_title_sweater_ronde_hals_dames_navy_marineblauw_m": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
   "tecnifibre_dames_thermozip_3_4_sleeve_marine_201403714": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
   "tecnifibre_dames_thermozip_3_4_sleeve_marine_comfortabele_marineblauw_l": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tecnifibre_dames_thermozip_3_4_sleeve_marine_title_sweater_ronde_hals_dames_navy_marineblauw_l": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -469,12 +1159,22 @@
     "text": "Op voorraad",
     "count": null
   },
-  "auto_comfortabele": {
+  "tecnifibre_dames_thermozip_3_4_sleeve_marine_title_sweater_ronde_hals_dames_navy_marineblauw_xl": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_sweater_ronde_hals_junior_unisex_navy": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
   "auto_trendy": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_joggingbroek_junior_unisex_navy": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -504,12 +1204,42 @@
     "text": "Op voorraad",
     "count": null
   },
+  "babolat_babol_color_marker_3_title_babolat_pure_aero_lite_racket_270_gr_2023": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tweedehands_tennisracket_wilson_blade_100_v9_0_300_gr_1_102601929": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tweedehands_tennisracket_wilson_blade_100_v9_0_300_gr_1_title_wilson_blade_100_v9_0_300_gr": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tutor_2_balwerper_op_batterij_34010011": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tutor_2_balwerper_op_batterij_title_tennis_tutor_2_ballenmachine_op_batterij": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "doos_met_18_kokers_van_4_head_tour_xt_ballen_350400061": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
   },
   "doos_met_18_kokers_van_4_head_tour_xt_ballen_570824": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "doos_met_18_kokers_van_4_head_tour_xt_ballen_title_head_tour_xt_karton_18_tubes_72_ballen": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -529,10 +1259,25 @@
     "text": "Niet op voorraad",
     "count": 0
   },
+  "doos_met_18_tubes_van_4_ballen_head_tour_title_head_tour_karton_18_tubes_72_ballen": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
   "doos_met_18_tubes_van_4_ballen_head_tour_570704_18": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
+  },
+  "koker_met_4_head_tour_xt_ballen_350400062": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "koker_met_4_head_tour_xt_ballen_title_head_tour_tube_4_ballen": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "babolat_pure_aero_98_gen9_racket_305_gr_100101967": {
     "status": "red",
@@ -544,7 +1289,17 @@
     "text": "Niet op voorraad",
     "count": 0
   },
+  "babolat_pure_aero_98_gen9_racket_305_gr_title_babolat_pure_aero_98_gen9_305_gr_1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
   "babolat_pure_aero_98_gen9_racket_305_gr_101567_l1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_title_babolat_pure_aero_98_gen9_305_gr_l1": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -559,7 +1314,17 @@
     "text": "Op voorraad",
     "count": null
   },
+  "babolat_pure_aero_98_gen9_racket_305_gr_title_babolat_pure_aero_98_gen9_305_gr_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "babolat_pure_aero_98_gen9_racket_305_gr_101567_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_title_babolat_pure_aero_98_gen9_305_gr_l2": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -574,7 +1339,17 @@
     "text": "Op voorraad",
     "count": null
   },
+  "babolat_pure_aero_98_gen9_racket_305_gr_title_babolat_pure_aero_98_gen9_305_gr_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "babolat_pure_aero_98_gen9_racket_305_gr_101567_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_title_babolat_pure_aero_98_gen9_305_gr_l3": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -589,7 +1364,17 @@
     "text": "Op voorraad",
     "count": null
   },
+  "babolat_pure_aero_98_gen9_racket_305_gr_title_babolat_pure_aero_98_gen9_305_gr_4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "babolat_pure_aero_98_gen9_racket_305_gr_101567_l4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_98_gen9_racket_305_gr_title_babolat_pure_aero_98_gen9_305_gr_l4": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -604,7 +1389,17 @@
     "text": "Niet op voorraad",
     "count": 0
   },
+  "babolat_pure_aero_gen9_racket_300_gr_title_babolat_pure_aero_gen9_300_gr_1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
   "babolat_pure_aero_gen9_racket_300_gr_101569_l1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_title_babolat_pure_aero_gen9_300_gr_l1": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -619,7 +1414,17 @@
     "text": "Op voorraad",
     "count": null
   },
+  "babolat_pure_aero_gen9_racket_300_gr_title_babolat_pure_aero_gen9_300_gr_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "babolat_pure_aero_gen9_racket_300_gr_101569_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_title_babolat_pure_aero_gen9_300_gr_l2": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -634,7 +1439,17 @@
     "text": "Op voorraad",
     "count": null
   },
+  "babolat_pure_aero_gen9_racket_300_gr_title_babolat_pure_aero_gen9_300_gr_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "babolat_pure_aero_gen9_racket_300_gr_101569_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_gen9_racket_300_gr_title_babolat_pure_aero_gen9_300_gr_l3": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -649,145 +1464,55 @@
     "text": "Op voorraad",
     "count": null
   },
+  "babolat_pure_aero_gen9_racket_300_gr_title_babolat_pure_aero_gen9_300_gr_4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "babolat_pure_aero_gen9_racket_300_gr_101569_l4": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
   },
-  "babolat_pure_aero_team_gen9_racket_285_gr_100101985": {
+  "babolat_pure_aero_gen9_racket_300_gr_title_babolat_pure_aero_gen9_300_gr_l4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_101571_1": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "babolat_pure_aero_team_gen9_racket_285_gr_101571_0": {
+  "auto_101571_2": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "babolat_pure_aero_team_gen9_racket_285_gr_101571_l0": {
+  "auto_101571_3": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "babolat_pure_aero_team_gen9_racket_285_gr_100101986": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+  "auto_101571_4": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
-  "babolat_pure_aero_team_gen9_racket_285_gr_101571_1": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+  "auto_101572_1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
-  "babolat_pure_aero_team_gen9_racket_285_gr_101571_l1": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+  "auto_101572_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
-  "babolat_pure_aero_team_gen9_racket_285_gr_100101987": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_team_gen9_racket_285_gr_101571_2": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_team_gen9_racket_285_gr_101571_l2": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_team_gen9_racket_285_gr_100101988": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_team_gen9_racket_285_gr_101571_3": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_team_gen9_racket_285_gr_101571_l3": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_team_gen9_racket_285_gr_100101989": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_team_gen9_racket_285_gr_101571_4": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_team_gen9_racket_285_gr_101571_l4": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_100101994": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_101572_0": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_101572_l0": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_100101995": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_101572_1": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_101572_l1": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_100101996": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_101572_2": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_101572_l2": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_100101997": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_101572_3": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
-  },
-  "babolat_pure_aero_lite_gen9_racket_270_gr_101572_l3": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+  "auto_101572_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "auto_101572_4": {
     "status": "red",
@@ -799,30 +1524,110 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_751239_100": {
-    "status": "red",
-    "text": "Niet op voorraad",
-    "count": 0
+  "babolat_pure_aero_tennistas_voor_6_rackets_240300320": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_tennistas_voor_6_rackets_751239": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_tennistas_voor_6_rackets_title_babolat_pure_aero_6r_tennistas": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_aero_tennistas_voor_6_rackets_751239_100": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "auto_753114_100": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_232606_1": {
+  "auto_title_tennis_tutor_tennis_twist_ballenmachine_op_batterij": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_232606_2": {
+  "tennisracket_head_squared_295_gr_100402345": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_232606_3": {
+  "tennisracket_head_squared_295_gr_232606_1": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
+  },
+  "tennisracket_head_squared_295_gr_title_head_squared_295_gr_1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_squared_295_gr_232606_l1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_squared_295_gr_title_head_squared_295_gr_l1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_squared_295_gr_100402346": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_squared_295_gr_232606_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_squared_295_gr_title_head_squared_295_gr_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_squared_295_gr_232606_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_squared_295_gr_title_head_squared_295_gr_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_squared_295_gr_100402453": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_squared_295_gr_232606_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_squared_295_gr_title_head_squared_295_gr_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_squared_295_gr_232606_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_squared_295_gr_title_head_squared_295_gr_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "auto_232606_4": {
     "status": "red",
@@ -859,25 +1664,120 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_wr215411u_2": {
+  "wilson_defyer_100_v1_tennisracket_300_g_100802649": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_wr215411u_3": {
+  "wilson_defyer_100_v1_tennisracket_300_g_wr215411u_1": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_wr215411u_4": {
+  "wilson_defyer_100_v1_tennisracket_300_g_title_wilson_defyer_100_v1_300_gr_1": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_wr8058001": {
+  "wilson_defyer_100_v1_tennisracket_300_g_wr215411u_l1": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_title_wilson_defyer_100_v1_300_gr_l1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_100802650": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_wr215411u_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_title_wilson_defyer_100_v1_300_gr_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_wr215411u_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_title_wilson_defyer_100_v1_300_gr_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_100802651": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_wr215411u_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_title_wilson_defyer_100_v1_300_gr_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_wr215411u_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_title_wilson_defyer_100_v1_300_gr_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_100802652": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_wr215411u_4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_title_wilson_defyer_100_v1_300_gr_4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_wr215411u_l4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100_v1_tennisracket_300_g_title_wilson_defyer_100_v1_300_gr_l4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_super_tour_15_tas_241500546": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_super_tour_15_tas_wr8058001": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_super_tour_15_tas_title_wilson_defyer_super_tour_15_tennistas": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "auto_wr8058101": {
     "status": "red",
@@ -919,12 +1819,57 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_tas_bob_ye_125": {
-    "status": "red",
-    "text": "Niet op voorraad",
-    "count": 0
+  "tennispro_tour_ace_spin_haspel_200_meter_1_300300496": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
-  "auto_tas_bob_ye_130": {
+  "tennispro_tour_ace_spin_haspel_200_meter_1_tas_bob_ye_geel_1_25mm": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_haspel_200_meter_1_title_tennispro_tour_ace_spin_200m_geel_geel_1_25mm": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_haspel_200_meter_1_300300495": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_haspel_200_meter_1_tas_bob_ye_130": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_haspel_200_meter_1_title_tennispro_tour_ace_spin_200m_geel_130": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_haspel_200_meter_1_tas_bob_ye_1.30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_haspel_200_meter_1_title_tennispro_tour_ace_spin_200m_geel_1.30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_haspel_200_meter_1_tas_bob_ye_1_30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_haspel_200_meter_1_title_tennispro_tour_ace_spin_200m_geel_1_30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_tas_bob_ye_125": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -949,12 +1894,57 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_tas_bob_si_125": {
-    "status": "red",
-    "text": "Niet op voorraad",
-    "count": 0
+  "tennispro_tour_ace_spin_snaarrol_200_meter_300300493": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
-  "auto_tas_bob_si_130": {
+  "tennispro_tour_ace_spin_snaarrol_200_meter_tas_bob_si_grijs_1_25mm": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_snaarrol_200_meter_title_tennispro_tour_ace_spin_200m_grijs_grijs_1_25mm": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_snaarrol_200_meter_300300494": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_snaarrol_200_meter_tas_bob_si_130": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_snaarrol_200_meter_title_tennispro_tour_ace_spin_200m_grijs_130": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_snaarrol_200_meter_tas_bob_si_1.30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_snaarrol_200_meter_title_tennispro_tour_ace_spin_200m_grijs_1.30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_snaarrol_200_meter_tas_bob_si_1_30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_tour_ace_spin_snaarrol_200_meter_title_tennispro_tour_ace_spin_200m_grijs_1_30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_tas_bob_si_125": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -1024,17 +2014,92 @@
     "text": "Niet op voorraad",
     "count": 0
   },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_300300512": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_sg_bob_wh_wit_1_25mm": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_title_tennispro_synthetic_gut_snarenrol_200m_wit_1_25mm": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_300300513": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_sg_bob_wh_130": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_title_tennispro_synthetic_gut_snarenrol_200m_130": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_sg_bob_wh_1.30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_title_tennispro_synthetic_gut_snarenrol_200m_1.30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_sg_bob_wh_1_30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_title_tennispro_synthetic_gut_snarenrol_200m_1_30": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_300300514": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_sg_bob_wh_135": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_title_tennispro_synthetic_gut_snarenrol_200m_135": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_sg_bob_wh_1.35": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_title_tennispro_synthetic_gut_snarenrol_200m_1.35": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_sg_bob_wh_1_35": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennispro_synthetic_gut_snaarrol_200_meter_1_title_tennispro_synthetic_gut_snarenrol_200m_1_35": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
   "auto_sg_bob_wh_125": {
-    "status": "red",
-    "text": "Niet op voorraad",
-    "count": 0
-  },
-  "auto_sg_bob_wh_130": {
-    "status": "red",
-    "text": "Niet op voorraad",
-    "count": 0
-  },
-  "auto_sg_bob_wh_135": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -1074,22 +2139,122 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_502081_18": {
-    "status": "red",
-    "text": "Niet op voorraad",
-    "count": 0
+  "doos_met_18_kokers_van_4_ballen_babolat_team_all_court_350100027": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "doos_met_18_kokers_van_4_ballen_babolat_team_all_court_502081": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "doos_met_18_kokers_van_4_ballen_babolat_team_all_court_title_babolat_team_all_court_tennisballen_doos_18x4_blauw": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "doos_met_18_kokers_van_4_ballen_babolat_team_all_court_502081_18": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "auto_502082_18": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_502085_18": {
+  "babolat_gold_all_court_doos_met_18_kokers_van_4_ballen_350100051": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_gold_all_court_doos_met_18_kokers_van_4_ballen_502085": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_gold_all_court_doos_met_18_kokers_van_4_ballen_title_babolat_gold_all_court_karton_18_tubes_4_ballen": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_gold_all_court_doos_met_18_kokers_van_4_ballen_502085_18": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "gamma_risette_ballenverzamelmand_50_310400086": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "gamma_risette_ballenverzamelmand_50_title_gamma_risette_50_ballenmand_50_ballen": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "doos_met_18_bipacks_van_4_tecnifibre_x_one_ballen_351200010": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "doos_met_18_bipacks_van_4_tecnifibre_x_one_ballen_0238l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "doos_met_18_bipacks_van_4_tecnifibre_x_one_ballen_title_tecnifibre_x_one_carat_2011_2012_gebruikt_testracket_grip_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tecnifibre_t_fight_280_iso_280_g_racket_100700573": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_0238l2": {
+  "tecnifibre_t_fight_280_iso_280_g_racket_title_tecnifibre_t_fight_280_vo2_max_2011_2012_gebruikt_testracket_grip_2_1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tecnifibre_t_fight_280_iso_280_g_racket_title_tecnifibre_t_fight_280_vo2_max_2011_2012_gebruikt_testracket_grip_2_l1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tecnifibre_t_fight_280_iso_280_g_racket_100700574": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tecnifibre_t_fight_280_iso_280_g_racket_title_tecnifibre_t_fight_280_vo2_max_2011_2012_gebruikt_testracket_grip_2_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tecnifibre_t_fight_280_iso_280_g_racket_title_tecnifibre_t_fight_280_vo2_max_2011_2012_gebruikt_testracket_grip_2_l2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tecnifibre_t_fight_280_iso_280_g_racket_100700575": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tecnifibre_t_fight_280_iso_280_g_racket_title_tecnifibre_t_fight_280_vo2_max_2011_2012_gebruikt_testracket_grip_2_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tecnifibre_t_fight_280_iso_280_g_racket_title_tecnifibre_t_fight_280_vo2_max_2011_2012_gebruikt_testracket_grip_2_l3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_tecnifibre_t_fight_295_vo2_max_2011_2012_gebruikt_testracket_grip_3": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
@@ -1099,72 +2264,1207 @@
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_kkiq": {
+  "tennisracket_pro_kennex_ki_q_15_285_gr_100600498": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_title_prokennex_kinetic_q_5_pro_310_ca_2019_gebruikt_testracket_grip_3_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_title_prokennex_kinetic_q_5_pro_310_ca_2019_gebruikt_testracket_grip_3_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_100600499": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_title_prokennex_kinetic_q_5_pro_310_ca_2019_gebruikt_testracket_grip_3_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_title_prokennex_kinetic_q_5_pro_310_ca_2019_gebruikt_testracket_grip_3_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_100600500": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_title_prokennex_kinetic_q_5_pro_310_ca_2019_gebruikt_testracket_grip_3_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_title_prokennex_kinetic_q_5_pro_310_ca_2019_gebruikt_testracket_grip_3_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_100600501": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_title_prokennex_kinetic_q_5_pro_310_ca_2019_gebruikt_testracket_grip_3_4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_kkiq_l4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_pro_kennex_ki_q_15_285_gr_title_prokennex_kinetic_q_5_pro_310_ca_2019_gebruikt_testracket_grip_3_l4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_prokennex_kinetic_q30_oversize_ca_2015_2016_gebruikt_testracket_grip_2": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_232217": {
+  "yonex_head_graphene_360_extreme_s_lite_320300375": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "yonex_head_graphene_360_extreme_s_lite_232217": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "yonex_head_graphene_360_extreme_s_lite_title_head_graphene_360_extreme_s_280g_gebruikt_testracket_grip_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "snaar_head_graphene_360_extreme_mp_mp_lite_team_320300374": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "snaar_head_graphene_360_extreme_mp_mp_lite_team_235320_3_test_mag": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "snaar_head_graphene_360_extreme_mp_mp_lite_team_title_head_graphene_360_extreme_mp_300g_gebruikt_testracket_grip_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_extreme_mp_lite_tennisracket_280_gr_100402056": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_235320_3_test_mag": {
+  "head_extreme_mp_lite_tennisracket_280_gr_title_head_youtek_extreme_lite_265g_gebruikt_testracket_grip_2_0": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_234202_2": {
+  "head_extreme_mp_lite_tennisracket_280_gr_title_head_youtek_extreme_lite_265g_gebruikt_testracket_grip_2_l0": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_232638_3": {
+  "head_extreme_mp_lite_tennisracket_280_gr_100402057": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_extreme_mp_lite_tennisracket_280_gr_title_head_youtek_extreme_lite_265g_gebruikt_testracket_grip_2_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_extreme_mp_lite_tennisracket_280_gr_title_head_youtek_extreme_lite_265g_gebruikt_testracket_grip_2_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_extreme_mp_lite_tennisracket_280_gr_100402058": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_231937_2": {
+  "head_extreme_mp_lite_tennisracket_280_gr_title_head_youtek_extreme_lite_265g_gebruikt_testracket_grip_2_2": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_232538_2": {
+  "head_extreme_mp_lite_tennisracket_280_gr_title_head_youtek_extreme_lite_265g_gebruikt_testracket_grip_2_l2": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_238707_3": {
+  "head_extreme_mp_lite_tennisracket_280_gr_100402059": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_extreme_mp_lite_tennisracket_280_gr_title_head_youtek_extreme_lite_265g_gebruikt_testracket_grip_2_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_extreme_mp_lite_tennisracket_280_gr_title_head_youtek_extreme_lite_265g_gebruikt_testracket_grip_2_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_extreme_mp_lite_tennisracket_280_gr_100402060": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_231837_3": {
+  "head_extreme_mp_lite_tennisracket_280_gr_title_head_youtek_extreme_lite_265g_gebruikt_testracket_grip_2_4": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_7t49e891_3_test_mag": {
+  "head_extreme_mp_lite_tennisracket_280_gr_title_head_youtek_extreme_lite_265g_gebruikt_testracket_grip_2_l4": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_7t49d891_3": {
+  "test_van_het_head_boom_mp_ul_alternate_tennisracket_255_gr_101302640": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_head_boom_mp_ul_alternate_tennisracket_255_gr_234202": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_head_boom_mp_ul_alternate_tennisracket_255_gr_title_head_boom_mp_2022_teasing_295g_onbespannen_gebruikt_testracket_grip_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_head_boom_mp_ul_alternate_tennisracket_255_gr_234202_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_graphene_touch_xt_graph_360_radical_s_radical_lite_grommet_320300055": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_graphene_touch_xt_graph_360_radical_s_radical_lite_grommet_232638": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_graphene_touch_xt_graph_360_radical_s_radical_lite_grommet_title_head_graphene_touch_radical_s_280g_gebruikt_testracket_grip_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_graphene_touch_xt_graph_360_radical_s_radical_lite_grommet_232638_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_head_radical_mp_300_g_tennisracket_100402228": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_head_radical_mp_300_g_tennisracket_title_head_youtek_ig_radical_mp_295g_gebruikt_testracket_grip_3_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_head_radical_mp_300_g_tennisracket_title_head_youtek_ig_radical_mp_295g_gebruikt_testracket_grip_3_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_head_radical_mp_300_g_tennisracket_100402232": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_head_radical_mp_300_g_tennisracket_title_head_youtek_ig_radical_mp_295g_gebruikt_testracket_grip_3_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_head_radical_mp_300_g_tennisracket_title_head_youtek_ig_radical_mp_295g_gebruikt_testracket_grip_3_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_360_radical_lite_s_2021_320300386": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_360_radical_lite_s_2021_title_head_graphene_radical_rev_260g_gebruikt_testracket_grip_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_youtek_graphene_xt_instinct_lite_2015_beschermstrip_320300016": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_youtek_graphene_xt_instinct_lite_2015_beschermstrip_231937": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_youtek_graphene_xt_instinct_lite_2015_beschermstrip_title_head_graphene_instinct_lite_270g_gebruikt_testracket_grip_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_youtek_graphene_xt_instinct_lite_2015_beschermstrip_231937_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_youtek_graphene_xt_instinct_lite_2015_beschermstrip_title_head_graphene_xt_instinct_s_270g_gebruikt_testracket_grip_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_youtek_graphene_xt_instinct_lite_2015_beschermstrip_title_head_graphene_xt_instinct_lite_280g_grip_2_tweedehands_testracket": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_100402203": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_xt_speed_mpa_300g_gebruikt_testracket_grip_3_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_xt_speed_mpa_300g_gebruikt_testracket_grip_3_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_100402190": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_7t45q805_3": {
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_xt_speed_mpa_300g_gebruikt_testracket_grip_3_2": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_7t45q891_2": {
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_xt_speed_mpa_300g_gebruikt_testracket_grip_3_l2": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
   },
-  "auto_7t40h591_3": {
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_100402191": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_xt_speed_mpa_300g_gebruikt_testracket_grip_3_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_xt_speed_mpa_300g_gebruikt_testracket_grip_3_l3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "head_touch_prestige_tour_2018_snaar_320300244": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_touch_prestige_tour_2018_snaar_232538": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_touch_prestige_tour_2018_snaar_title_head_graphene_prestige_tour_305g_gebruikt_testracket_grip_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_touch_prestige_tour_2018_snaar_232538_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_238707_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_mxg_3_295g_gebruikt_testracket_grip_3_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_238707_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_mxg_3_295g_gebruikt_testracket_grip_3_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_238707_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_mxg_3_295g_gebruikt_testracket_grip_3_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_238707_l2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_mxg_3_295g_gebruikt_testracket_grip_3_l2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_238707_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_mxg_3_295g_gebruikt_testracket_grip_3_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_238707_l3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_mxg_3_295g_gebruikt_testracket_grip_3_l3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_speed_s_285g_gebruikt_testracket_grip_3_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_speed_s_285g_gebruikt_testracket_grip_3_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_speed_s_285g_gebruikt_testracket_grip_3_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_speed_s_285g_gebruikt_testracket_grip_3_l2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_speed_s_285g_gebruikt_testracket_grip_3_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_speed_s_285g_gebruikt_testracket_grip_3_l3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_231837_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_speed_s_285g_gebruikt_testracket_grip_3_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_231837_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_speed_s_285g_gebruikt_testracket_grip_3_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_231837_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_speed_s_285g_gebruikt_testracket_grip_3_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_231837_l2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_speed_s_285g_gebruikt_testracket_grip_3_l2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_231837_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_speed_s_285g_gebruikt_testracket_grip_3_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_231837_l3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_graphene_touch_speed_xtr_285_gr_title_head_graphene_touch_speed_s_285g_gebruikt_testracket_grip_3_l3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "test_van_het_prince_tour_100_tennisracket_310_gr_101302628": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_prince_tour_100_tennisracket_310_gr_7t49e891_3_test_mag": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_prince_tour_100_tennisracket_310_gr_title_prince_exo3_tour_100t_290g_gebruikt_testracket_grip_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_prince_tour_100_tennisracket_310_gr_7t49d891": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_prince_tour_100_tennisracket_310_gr_title_prince_exo3_tour_100_limited_edition_310g_gebruikt_testracket_grip_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_prince_tour_100_tennisracket_310_gr_7t49d891_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "prince_test_tour_98_racket_305_g_101302679": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "prince_test_tour_98_racket_305_g_7t45q805_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "prince_test_tour_98_racket_305_g_title_prince_textreme_beast_o3_98_300g_gebruikt_testracket_grip_3_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "prince_test_tour_98_racket_305_g_7t45q805_l2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "prince_test_tour_98_racket_305_g_title_prince_textreme_beast_o3_98_300g_gebruikt_testracket_grip_3_l2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "prince_test_tour_98_racket_305_g_101302626": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "prince_test_tour_98_racket_305_g_7t45q805_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "prince_test_tour_98_racket_305_g_title_prince_textreme_beast_o3_98_300g_gebruikt_testracket_grip_3_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "prince_test_tour_98_racket_305_g_7t45q805_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "prince_test_tour_98_racket_305_g_title_prince_textreme_beast_o3_98_300g_gebruikt_testracket_grip_3_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tweedehands_tennisracket_prince_beast_250_250_gr_102601708": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tweedehands_tennisracket_prince_beast_250_250_gr_7t45q891": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tweedehands_tennisracket_prince_beast_250_250_gr_title_prince_textreme_beast_104_260g_gebruikt_testracket_grip_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tweedehands_tennisracket_prince_beast_250_250_gr_7t45q891_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_prince_tour_100_tennisracket_310_gr_7t40h591": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_prince_tour_100_tennisracket_310_gr_title_prince_textreme_tour_100t_290g_gebruikt_testracket_grip_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "test_van_het_prince_tour_100_tennisracket_310_gr_7t40h591_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_racketbox_24_7": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_ruilen_retourneren": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_samenwerking_clubs_trainers": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_voor_bespaners": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_voor_tennis_padelclubs": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_tc_laarne_clubkledij_bestellen": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_sponsoring_talent_support": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_voor_trainers": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_onze_sportshop": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_tennis_rackets_schoenen_kledij": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_babolat_tennis_ontdek_het_merk": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "yonex_babolat_pure_aero_t_l_si_jr26_gen9_2026_320300590": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "yonex_babolat_pure_aero_t_l_si_jr26_gen9_2026_title_babolat_pure_aero_gen_9_2026_de_referentie_voor_spin": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_strike_97_tennisrackets_310_g_2_pack_100101644": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_strike_97_tennisrackets_310_g_2_pack_title_babolat_pure_strike_grey_2025_rackets_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_strike_97_tennisrackets_310_g_2_pack_title_babolat_pure_strike_grey_2025_rackets_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_strike_97_tennisrackets_310_g_2_pack_100101645": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_strike_97_tennisrackets_310_g_2_pack_title_babolat_pure_strike_grey_2025_rackets_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_strike_97_tennisrackets_310_g_2_pack_title_babolat_pure_strike_grey_2025_rackets_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_strike_97_tennisrackets_310_g_2_pack_100101646": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_strike_97_tennisrackets_310_g_2_pack_title_babolat_pure_strike_grey_2025_rackets_4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "babolat_pure_strike_97_tennisrackets_310_g_2_pack_title_babolat_pure_strike_grey_2025_rackets_l4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_head_tennis_ontdek_het_merk": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_boom_team_l_260_gr_100401925": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_boom_team_l_260_gr_title_head_boom_tennisrackets_0": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_boom_team_l_260_gr_title_head_boom_tennisrackets_l0": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_boom_team_l_260_gr_100401926": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_boom_team_l_260_gr_title_head_boom_tennisrackets_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_boom_team_l_260_gr_title_head_boom_tennisrackets_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_boom_team_l_260_gr_100401927": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_boom_team_l_260_gr_title_head_boom_tennisrackets_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_boom_team_l_260_gr_title_head_boom_tennisrackets_l2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_100802653": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_title_wilson_defyer_tennisracket_kopen_0": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_title_wilson_defyer_tennisracket_kopen_l0": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_100802654": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_title_wilson_defyer_tennisracket_kopen_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_title_wilson_defyer_tennisracket_kopen_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_100802655": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_title_wilson_defyer_tennisracket_kopen_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_title_wilson_defyer_tennisracket_kopen_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_100802656": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_title_wilson_defyer_tennisracket_kopen_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_title_wilson_defyer_tennisracket_kopen_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_100802657": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_title_wilson_defyer_tennisracket_kopen_4": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wilson_defyer_100l_v1_tennisracket_285_g_title_wilson_defyer_tennisracket_kopen_l4": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_gravity_tour_zverev_2026_305_g_100402486": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_gravity_tour_zverev_2026_305_g_title_head_gravity_tennisrackets_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_gravity_tour_zverev_2026_305_g_title_head_gravity_tennisrackets_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_head_gravity_tour_zverev_2026_305_g_100402481": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_gravity_tour_zverev_2026_305_g_title_head_gravity_tennisrackets_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_head_gravity_tour_zverev_2026_305_g_title_head_gravity_tennisrackets_l3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_de_snelste_weg_naar_de_overwinning": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "head_hydrosorb_comfort_grip_x1_2_31040006": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "head_hydrosorb_comfort_grip_x1_2_title_head_squared_win_aan_comfort": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "auto_title_wilson_het_universum_van_het_merk": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_100802435": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_title_wilson_blade_v10_tennisracket_1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_title_wilson_blade_v10_tennisracket_l1": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_100802436": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_title_wilson_blade_v10_tennisracket_2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_title_wilson_blade_v10_tennisracket_l2": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_100802437": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_title_wilson_blade_v10_tennisracket_3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_title_wilson_blade_v10_tennisracket_l3": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_100802438": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_title_wilson_blade_v10_tennisracket_4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_blade_100_v10_300_gr_title_wilson_blade_v10_tennisracket_l4": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001872": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_40": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001873": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_40_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001874": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_41_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001875": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_42": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001876": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_42_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001877": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_43_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001878": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_44": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001879": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_44_5": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001880": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_45": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001881": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_46": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001882": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_46_5": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_720001883": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "asics_gel_challenger_15_limited_editionpadelschoenen_title_limited_edition_grenzeloos_effect_wit_47": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "snaar_wilson_pro_staff_x_v14_0_b_g_2023_320300502": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "snaar_wilson_pro_staff_x_v14_0_b_g_2023_title_wilson_pro_staff_v14_wilson_rackets_tennis": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_100802381": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_title_sla_met_kracht_speel_vol_vrijheid_wilson_ultra_v5_0": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_title_sla_met_kracht_speel_vol_vrijheid_wilson_ultra_v5_l0": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_100802382": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_title_sla_met_kracht_speel_vol_vrijheid_wilson_ultra_v5_1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_title_sla_met_kracht_speel_vol_vrijheid_wilson_ultra_v5_l1": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_100802383": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_title_sla_met_kracht_speel_vol_vrijheid_wilson_ultra_v5_2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_title_sla_met_kracht_speel_vol_vrijheid_wilson_ultra_v5_l2": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_100802384": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_title_sla_met_kracht_speel_vol_vrijheid_wilson_ultra_v5_3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_title_sla_met_kracht_speel_vol_vrijheid_wilson_ultra_v5_l3": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_100802385": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_title_sla_met_kracht_speel_vol_vrijheid_wilson_ultra_v5_4": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "tennisracket_wilson_ultra_100l_v5_280_g_title_sla_met_kracht_speel_vol_vrijheid_wilson_ultra_v5_l4": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "auto_title_testshop": {
     "status": "red",
     "text": "Niet op voorraad",
     "count": 0
