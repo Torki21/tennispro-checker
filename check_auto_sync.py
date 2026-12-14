@@ -1,6 +1,7 @@
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
+import html as html_lib
 import re
 import json
 import os
@@ -48,69 +49,44 @@ def get_jouwweb_product_urls():
         except Exception as e:
             print(f"Kon sitemap {sm_url} niet lezen: {e}")
 
-    # Terugval: als sitemap niets oplevert, crawl interne links vanaf de startpagina
-    if not urls:
-        for base in SITE_CANDIDATES:
-            try:
-                home_html = fetch_text(base)
-                for href in re.findall(r'href=["\']([^"\']+)["\']', home_html, re.IGNORECASE):
-                    full = urllib.parse.urljoin(base, href).split("#")[0].split("?")[0]
-                    if full.startswith(base) and full.rstrip("/") != base:
-                        urls.add(full)
-                if urls:
-                    break
-            except Exception as e:
-                print(f"Kon startpagina {base} niet lezen: {e}")
-
     return sorted(urls)
 
 def extract_page_info(page_url):
     try:
-        html = fetch_text(page_url)
+        raw_html = fetch_text(page_url)
     except Exception:
         return "", []
 
-    if "Artikelnummer:" not in html and "artikelnummer" not in html.lower():
-        return "", []
-
     title = ""
-    m_h1 = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.DOTALL | re.IGNORECASE)
+    m_h1 = re.search(r"<h1[^>]*>(.*?)</h1>", raw_html, re.DOTALL | re.IGNORECASE)
     if m_h1:
-        title = re.sub(r"<[^>]+>", " ", m_h1.group(1))
+        title = html_lib.unescape(re.sub(r"<[^>]+>", " ", m_h1.group(1)))
         title = re.sub(r"\s+", " ", title).strip()
 
-    unlimited_skus = set()
-    variant_blocks = re.findall(r'\{[^{}]*"(?:sku|articleNumber|article_number)"\s*:\s*"[^"]+"[^{}]*\}', html, re.IGNORECASE)
-    found_structured = False
+    # Maak schone tekst zonder HTML-tags en entities
+    clean_text = html_lib.unescape(re.sub(r"<[^>]+>", " ", raw_html))
+    clean_text = re.sub(r"\s+", " ", clean_text)
 
-    for block in variant_blocks:
-        m_sku = re.search(r'"(?:sku|articleNumber|article_number)"\s*:\s*"([A-Za-z0-9._-]+)"', block, re.IGNORECASE)
-        if not m_sku:
-            continue
-        found_structured = True
-        sku = m_sku.group(1).strip()
+    # Sla pagina's over waarop expliciet JouwWeb's eigen voorraadteller of 'Uitverkocht' staat
+    has_own_stock_label = bool(
+        re.search(r'(?:Nog\s+[1-9]\d*\s+op\s+voorraad|[1-9]\d*\s+op\s+voorraad|Uitverkocht)', clean_text, re.IGNORECASE)
+    )
+    if has_own_stock_label:
+        return title, []
 
-        m_stock = re.search(r'"(?:stock|quantity|inventory)"\s*:\s*(\d+|null|true|false)', block, re.IGNORECASE)
-        m_unlim = re.search(r'"(?:unlimited|isUnlimited|inStock)"\s*:\s*(true|false)', block, re.IGNORECASE)
+    found_skus = set()
 
-        if m_stock:
-            val = m_stock.group(1).lower()
-            if val == "null" or val == "true":
-                unlimited_skus.add(sku)
-        elif m_unlim:
-            if m_unlim.group(1).lower() == "true":
-                unlimited_skus.add(sku)
-        else:
-            unlimited_skus.add(sku)
+    # 1. Zoek alle SKU's in JSON/data-attributen op de JouwWeb-productpagina
+    for m in re.finditer(r'["\'](?:sku|articleNumber|article_number)["\']\s*:\s*["\']([A-Za-z0-9._-]{4,30})["\']', raw_html, re.IGNORECASE):
+        sku = m.group(1).strip()
+        if not sku.isdigit() or len(sku) >= 4:
+            found_skus.add(sku)
 
-    if not found_structured:
-        clean_text = re.sub(r"<[^>]+>", " ", html)
-        has_own_stock_label = bool(re.search(r'(?:Nog\s+\d+\s+op\s+voorraad|\d+\s+op\s+voorraad|Uitverkocht)', clean_text, re.IGNORECASE))
-        if not has_own_stock_label:
-            for m in re.finditer(r"Artikelnummer:\s*([A-Za-z0-9._-]+)", clean_text):
-                unlimited_skus.add(m.group(1).strip())
+    # 2. Zoek 'Artikelnummer: ...' in de opgeschoonde tekst (werkt ook als label en waarde in aparte tags staan)
+    for m in re.finditer(r'Artikelnummer\s*:?\s*([A-Za-z0-9._-]{4,30})', clean_text, re.IGNORECASE):
+        found_skus.add(m.group(1).strip())
 
-    return title, sorted(unlimited_skus)
+    return title, sorted(found_skus)
 
 def title_words(text):
     words = re.findall(r"[a-z0-9]+", (text or "").lower())
@@ -234,6 +210,8 @@ def main():
     base_items = {}
     for url in urls:
         title, found_skus = extract_page_info(url)
+        if found_skus and len(base_items) < 5:
+            print(f"   Voorbeeld gevonden: {title} -> {found_skus}")
         for sku in found_skus:
             m = re.match(r"^([A-Za-z0-9]+?)(?:[-_]([A-Za-z0-9.]+))?$", sku)
             if m:
@@ -242,7 +220,7 @@ def main():
                 entry["skus"].add(sku)
                 if title and not entry["title"]:
                     entry["title"] = title
-        time.sleep(0.15)
+        time.sleep(0.1)
 
     if not base_items:
         print("WAARSCHUWING: 0 producten gevonden op tennisprogent.be. Bestaande stock.json blijft behouden.")
@@ -317,11 +295,11 @@ def main():
             if not already_covered:
                 results[f"auto_{clean_sku}"] = {"status": "red", "text": "Niet op voorraad", "count": 0}
 
-        time.sleep(0.25)
+        time.sleep(0.2)
 
     with open(STOCK_FILE, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
-    print("Klaar! stock.json is bijgewerkt.")
+    print(f"Klaar! stock.json is bijgewerkt met {len(results)} items.")
 
 if __name__ == "__main__":
     main()
