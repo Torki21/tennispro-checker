@@ -51,10 +51,12 @@ def get_jouwweb_product_urls():
 
     return sorted(urls)
 
-def extract_page_info(page_url):
+def extract_page_info(page_url, debug=False):
     try:
         raw_html = fetch_text(page_url)
-    except Exception:
+    except Exception as e:
+        if debug:
+            print(f"   [DEBUG] Fout bij ophalen {page_url}: {e}")
         return "", []
 
     title = ""
@@ -63,28 +65,32 @@ def extract_page_info(page_url):
         title = html_lib.unescape(re.sub(r"<[^>]+>", " ", m_h1.group(1)))
         title = re.sub(r"\s+", " ", title).strip()
 
-    # Maak schone tekst zonder HTML-tags en entities
     clean_text = html_lib.unescape(re.sub(r"<[^>]+>", " ", raw_html))
     clean_text = re.sub(r"\s+", " ", clean_text)
 
-    # Sla pagina's over waarop expliciet JouwWeb's eigen voorraadteller of 'Uitverkocht' staat
-    has_own_stock_label = bool(
-        re.search(r'(?:Nog\s+[1-9]\d*\s+op\s+voorraad|[1-9]\d*\s+op\s+voorraad|Uitverkocht)', clean_text, re.IGNORECASE)
-    )
-    if has_own_stock_label:
-        return title, []
-
     found_skus = set()
 
-    # 1. Zoek alle SKU's in JSON/data-attributen op de JouwWeb-productpagina
-    for m in re.finditer(r'["\'](?:sku|articleNumber|article_number)["\']\s*:\s*["\']([A-Za-z0-9._-]{4,30})["\']', raw_html, re.IGNORECASE):
-        sku = m.group(1).strip()
-        if not sku.isdigit() or len(sku) >= 4:
-            found_skus.add(sku)
+    # 1. Zoek alle mogelijke SKU / artikelnummer-velden in HTML-attributen & JSON
+    patterns = [
+        r'["\'](?:sku|articleNumber|article_number|productNumber|product_number|reference)["\']\s*:\s*["\']([A-Za-z0-9._-]{4,30})["\']',
+        r'data-(?:sku|article-number|product-number)=["\']([A-Za-z0-9._-]{4,30})["\']',
+        r'Artikelnummer\s*:?\s*([A-Za-z0-9._-]{4,30})'
+    ]
 
-    # 2. Zoek 'Artikelnummer: ...' in de opgeschoonde tekst (werkt ook als label en waarde in aparte tags staan)
-    for m in re.finditer(r'Artikelnummer\s*:?\s*([A-Za-z0-9._-]{4,30})', clean_text, re.IGNORECASE):
-        found_skus.add(m.group(1).strip())
+    for pat in patterns:
+        for m in re.finditer(pat, raw_html, re.IGNORECASE):
+            found_skus.add(m.group(1).strip())
+        for m in re.finditer(pat, clean_text, re.IGNORECASE):
+            found_skus.add(m.group(1).strip())
+
+    if debug:
+        print(f"   [DEBUG] URL: {page_url}")
+        print(f"   [DEBUG] HTML lengte: {len(raw_html)} | Titel: {title}")
+        idx = clean_text.lower().find("artikel")
+        if idx != -1:
+            print(f"   [DEBUG] Tekst rond 'artikel': {clean_text[max(0, idx-30):idx+120]}")
+        else:
+            print(f"   [DEBUG] Eerste 250 tekens van pagina: {clean_text[:250]}")
 
     return title, sorted(found_skus)
 
@@ -207,9 +213,12 @@ def main():
     urls = get_jouwweb_product_urls()
     print(f"   {len(urls)} pagina's gevonden.")
 
+    debug_url = next((u for u in urls if "pure-aero" in u.lower()), urls[0] if urls else None)
+
     base_items = {}
     for url in urls:
-        title, found_skus = extract_page_info(url)
+        is_debug = (url == debug_url)
+        title, found_skus = extract_page_info(url, debug=is_debug)
         if found_skus and len(base_items) < 5:
             print(f"   Voorbeeld gevonden: {title} -> {found_skus}")
         for sku in found_skus:
