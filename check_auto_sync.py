@@ -93,38 +93,63 @@ def extract_page_info(page_url):
 
     return title, sorted(unlimited_skus)
 
-def search_tennispro_handle(query_text):
+def title_words(text):
+    words = re.findall(r"[a-z0-9]+", (text or "").lower())
+    stop = {"racket", "tennisracket", "tennistas", "tas", "snaar", "tennissnaar", "gr", "de", "het", "een"}
+    return {w for w in words if len(w) >= 2 and w not in stop}
+
+def search_tennispro_products(query_text):
     if not query_text or len(query_text.strip()) < 3:
-        return None
+        return []
     query = urllib.parse.quote(query_text.strip())
-    suggest_url = f"{TENNISPRO_NL}/search/suggest.json?q={query}&resources[type]=product&resources[limit]=5"
+    suggest_url = f"{TENNISPRO_NL}/search/suggest.json?q={query}&resources[type]=product&resources[limit]=8"
     try:
         raw = fetch_text(suggest_url)
         data = json.loads(raw)
-        products = data.get("resources", {}).get("results", {}).get("products", [])
-        for p in products:
-            handle = p.get("handle")
-            if handle:
-                return handle
+        return data.get("resources", {}).get("results", {}).get("products", [])
     except Exception as e:
         print(f"Zoekfout op tennispro.nl voor '{query_text}': {e}")
-    return None
+    return []
 
 def find_best_tennispro_handle(base_ref, full_sku, page_title):
-    """Probeert eerst volledige SKU, dan basisreferentie, en als laatste de producttitel."""
-    for candidate in [full_sku, base_ref]:
-        if candidate and len(candidate) >= 4:
-            h = search_tennispro_handle(candidate)
-            if h:
-                return h
+    """Zoekt op SKU en titel, en kiest de best passende product-handle zonder verkeerde kruismatches."""
+    expected_words = title_words(page_title)
 
+    # 1. Probeer eerst op titel (meest betrouwbaar tegen verkeerde SKU-hits)
     if page_title:
         clean_title = re.sub(r"\([^)]*\)", " ", page_title)
         clean_title = re.sub(r"\b(\d+)R\b", r"\1 Rackets", clean_title, flags=re.IGNORECASE)
         clean_title = re.sub(r"\s+", " ", clean_title).strip()
-        h = search_tennispro_handle(clean_title)
-        if h:
-            return h
+        products = search_tennispro_products(clean_title)
+        best_handle = None
+        best_score = -1
+        for p in products:
+            h = p.get("handle")
+            p_title = p.get("title", "")
+            if not h:
+                continue
+            p_words = title_words(p_title)
+            overlap = len(expected_words & p_words)
+            # Straf af als een van beide 'jr'/'junior' bevat en de ander niet
+            if ("jr" in expected_words) != ("jr" in p_words or "junior" in p_words):
+                overlap -= 5
+            if overlap > best_score:
+                best_score = overlap
+                best_handle = h
+        if best_handle and best_score >= 2:
+            return best_handle
+
+    # 2. Probeer daarna op volledige SKU en basisreferentie
+    for candidate in [full_sku, base_ref]:
+        if candidate and len(candidate) >= 4:
+            products = search_tennispro_products(candidate)
+            for p in products:
+                h = p.get("handle")
+                p_words = title_words(p.get("title", ""))
+                if not h:
+                    continue
+                if not expected_words or len(expected_words & p_words) >= 1:
+                    return h
     return None
 
 def extract_variant_stock_counts(html, variants):
@@ -134,7 +159,6 @@ def extract_variant_stock_counts(html, variants):
         vid = str(v.get("id", ""))
         if not vid:
             continue
-        # Zoek strikt binnen hetzelfde JSON-object van deze variant (geen } ertussen)
         m = re.search(
             rf'\{{[^{{}}]*"id"\s*:\s*{vid}\b[^{{}}]*"(?:inventory_quantity|inventoryQuantity|quantity)"\s*:\s*"?(\d+)"?[^{{}}]*\}}',
             html,
@@ -186,12 +210,6 @@ def normalize_suffix(text):
 
 def main():
     results = {}
-    if os.path.exists(STOCK_FILE):
-        try:
-            with open(STOCK_FILE, "r", encoding="utf-8") as f:
-                results = json.load(f)
-        except Exception:
-            results = {}
 
     print("1. Productpagina's ophalen van tennisprogent.be...")
     urls = get_jouwweb_product_urls()
@@ -227,9 +245,6 @@ def main():
             for sku in sku_list:
                 clean_sku = re.sub(r"[^a-z0-9]+", "_", sku.lower()).strip("_")
                 results[f"auto_{clean_sku}"] = {"status": "red", "text": "Niet op voorraad", "count": 0}
-                for existing_key in list(results.keys()):
-                    if existing_key.endswith(f"_{clean_sku}") or f"_{clean_sku}_" in existing_key:
-                        results[existing_key] = {"status": "red", "text": "Niet op voorraad", "count": 0}
             continue
 
         print(f"   Match gevonden: {base_ref} -> {handle} ({len(variants)} varianten)")
@@ -276,6 +291,7 @@ def main():
                     results[k] = status_obj
                     found_keys_for_base.add(k)
 
+        # Elk artikelnummer op jouw site (bijv. L4 = 101572-4) dat niet op Tennispro.nl bestaat -> Niet op voorraad
         for sku in sku_list:
             clean_sku = re.sub(r"[^a-z0-9]+", "_", sku.lower()).strip("_")
             already_covered = any(k.endswith(f"_{clean_sku}") for k in found_keys_for_base)
@@ -286,7 +302,7 @@ def main():
 
     with open(STOCK_FILE, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
-    print("Klaar! stock.json is bijgewerkt.")
+    print("Klaar! stock.json is volledig opnieuw opgebouwd.")
 
 if __name__ == "__main__":
     main()
