@@ -6,13 +6,18 @@ import json
 import os
 import time
 
-JOUW_SITE = "https://www.tennisprogent.be"
+SITE_CANDIDATES = [
+    "https://www.tennisprogent.be",
+    "https://tennisprogent.be"
+]
 TENNISPRO_NL = "https://www.tennispro.nl"
 STOCK_FILE = "stock.json"
 MAX_ZICHTBAAR_AANTAL = 5
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "nl-BE,nl;q=0.9,en;q=0.8"
 }
 
 def fetch_text(url, timeout=15):
@@ -22,7 +27,7 @@ def fetch_text(url, timeout=15):
 
 def get_jouwweb_product_urls():
     urls = set()
-    sitemap_candidates = [f"{JOUW_SITE}/sitemap.xml"]
+    sitemap_candidates = [f"{base}/sitemap.xml" for base in SITE_CANDIDATES]
     visited_sitemaps = set()
 
     while sitemap_candidates:
@@ -38,14 +43,28 @@ def get_jouwweb_product_urls():
                     link = loc.text.strip()
                     if link.endswith(".xml"):
                         sitemap_candidates.append(link)
-                    elif link.startswith(JOUW_SITE) and link.rstrip("/") != JOUW_SITE:
+                    elif any(link.startswith(b) and link.rstrip("/") != b for b in SITE_CANDIDATES):
                         urls.add(link)
         except Exception as e:
             print(f"Kon sitemap {sm_url} niet lezen: {e}")
+
+    # Terugval: als sitemap niets oplevert, crawl interne links vanaf de startpagina
+    if not urls:
+        for base in SITE_CANDIDATES:
+            try:
+                home_html = fetch_text(base)
+                for href in re.findall(r'href=["\']([^"\']+)["\']', home_html, re.IGNORECASE):
+                    full = urllib.parse.urljoin(base, href).split("#")[0].split("?")[0]
+                    if full.startswith(base) and full.rstrip("/") != base:
+                        urls.add(full)
+                if urls:
+                    break
+            except Exception as e:
+                print(f"Kon startpagina {base} niet lezen: {e}")
+
     return sorted(urls)
 
 def extract_page_info(page_url):
-    """Haalt producttitel en SKU's (met Voorraad = Onbeperkt) op van jouw JouwWeb-pagina."""
     try:
         html = fetch_text(page_url)
     except Exception:
@@ -112,10 +131,8 @@ def search_tennispro_products(query_text):
     return []
 
 def find_best_tennispro_handle(base_ref, full_sku, page_title):
-    """Zoekt op SKU en titel, en kiest de best passende product-handle zonder verkeerde kruismatches."""
     expected_words = title_words(page_title)
 
-    # 1. Probeer eerst op titel (meest betrouwbaar tegen verkeerde SKU-hits)
     if page_title:
         clean_title = re.sub(r"\([^)]*\)", " ", page_title)
         clean_title = re.sub(r"\b(\d+)R\b", r"\1 Rackets", clean_title, flags=re.IGNORECASE)
@@ -130,7 +147,6 @@ def find_best_tennispro_handle(base_ref, full_sku, page_title):
                 continue
             p_words = title_words(p_title)
             overlap = len(expected_words & p_words)
-            # Straf af als een van beide 'jr'/'junior' bevat en de ander niet
             if ("jr" in expected_words) != ("jr" in p_words or "junior" in p_words):
                 overlap -= 5
             if overlap > best_score:
@@ -139,7 +155,6 @@ def find_best_tennispro_handle(base_ref, full_sku, page_title):
         if best_handle and best_score >= 2:
             return best_handle
 
-    # 2. Probeer daarna op volledige SKU en basisreferentie
     for candidate in [full_sku, base_ref]:
         if candidate and len(candidate) >= 4:
             products = search_tennispro_products(candidate)
@@ -153,7 +168,6 @@ def find_best_tennispro_handle(base_ref, full_sku, page_title):
     return None
 
 def extract_variant_stock_counts(html, variants):
-    """Leest uitsluitend het exacte voorraadaantal per specifieke variant-ID uit het thema-JSON."""
     variant_counts = {}
     for v in variants:
         vid = str(v.get("id", ""))
@@ -166,11 +180,7 @@ def extract_variant_stock_counts(html, variants):
         )
         if m:
             qty = int(m.group(1))
-            if qty > 0:
-                variant_counts[vid] = min(qty, MAX_ZICHTBAAR_AANTAL)
-            else:
-                variant_counts[vid] = 0
-
+            variant_counts[vid] = min(qty, MAX_ZICHTBAAR_AANTAL) if qty > 0 else 0
     return variant_counts
 
 def check_shopify_product(handle):
@@ -210,10 +220,16 @@ def normalize_suffix(text):
 
 def main():
     results = {}
+    if os.path.exists(STOCK_FILE):
+        try:
+            with open(STOCK_FILE, "r", encoding="utf-8") as f:
+                results = json.load(f)
+        except Exception:
+            results = {}
 
     print("1. Productpagina's ophalen van tennisprogent.be...")
     urls = get_jouwweb_product_urls()
-    print(f"   {len(urls)} pagina's gevonden in sitemap.")
+    print(f"   {len(urls)} pagina's gevonden.")
 
     base_items = {}
     for url in urls:
@@ -227,6 +243,10 @@ def main():
                 if title and not entry["title"]:
                     entry["title"] = title
         time.sleep(0.15)
+
+    if not base_items:
+        print("WAARSCHUWING: 0 producten gevonden op tennisprogent.be. Bestaande stock.json blijft behouden.")
+        return
 
     print(f"2. {len(base_items)} unieke basisreferenties vergelijken met tennispro.nl...")
     for base_ref, info in base_items.items():
@@ -291,7 +311,6 @@ def main():
                     results[k] = status_obj
                     found_keys_for_base.add(k)
 
-        # Elk artikelnummer op jouw site (bijv. L4 = 101572-4) dat niet op Tennispro.nl bestaat -> Niet op voorraad
         for sku in sku_list:
             clean_sku = re.sub(r"[^a-z0-9]+", "_", sku.lower()).strip("_")
             already_covered = any(k.endswith(f"_{clean_sku}") for k in found_keys_for_base)
@@ -302,7 +321,7 @@ def main():
 
     with open(STOCK_FILE, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
-    print("Klaar! stock.json is volledig opnieuw opgebouwd.")
+    print("Klaar! stock.json is bijgewerkt.")
 
 if __name__ == "__main__":
     main()
