@@ -43,7 +43,7 @@
     "status": "green",
     "text": "Op voorraad"
   },
-  "synthetic_gut_888836_1.35": {
+  "synthetic_gut_888836_1.30": {
     "status": "green",
     "text": "Op voorraad"
   },
@@ -51,7 +51,7 @@
     "status": "green",
     "text": "Op voorraad"
   },
-  "synthetic_gut_888836_1.30": {
+  "synthetic_gut_888836_1.35": {
     "status": "green",
     "text": "Op voorraad"
   },
@@ -71,15 +71,19 @@
     "status": "green",
     "text": "Op voorraad"
   },
-  "synthetic_gut_888832_1.25": {
-    "status": "green",
-    "text": "Op voorraad"
-  },
   "synthetic_gut_888832_1.30": {
     "status": "green",
     "text": "Op voorraad"
   },
+  "synthetic_gut_888832_1.25": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
   "synthetic_gut_888834": {
+    "status": "green",
+    "text": "Op voorraad"
+  },
+  "synthetic_gut_888834_1.30": {
     "status": "green",
     "text": "Op voorraad"
   },
@@ -88,10 +92,6 @@
     "text": "Op voorraad"
   },
   "synthetic_gut_888834_1.25": {
-    "status": "green",
-    "text": "Op voorraad"
-  },
-  "synthetic_gut_888834_1.30": {
     "status": "green",
     "text": "Op voorraad"
   },
@@ -119,7 +119,7 @@
     "status": "green",
     "text": "Op voorraad"
   },
-  "synthetic_gut_888830_1.25": {
+  "synthetic_gut_888830_1.35": {
     "status": "green",
     "text": "Op voorraad"
   },
@@ -127,7 +127,7 @@
     "status": "green",
     "text": "Op voorraad"
   },
-  "synthetic_gut_888830_1.35": {
+  "synthetic_gut_888830_1.25": {
     "status": "green",
     "text": "Op voorraad"
   },
