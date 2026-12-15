@@ -31,12 +31,17 @@ import json
 import os
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 SITE_CANDIDATES = ["https://www.tennisprogent.be", "https://tennisprogent.be"]
 TENNISPRO_NL = "https://www.tennispro.nl"
 STOCK_FILE = "stock.json"
 KOPPEL_FILE = "koppelingen.json"
 RAPPORT_FILE = "rapport.md"
+CACHE_FILE = "koppel_cache.json"     # onthoudt gevonden koppelingen -> niet elk uur opnieuw zoeken
+MAX_DUUR_MINUTEN = 15                # daarna stopt het script netjes; rest houdt vorige status
+GELIJKTIJDIG = 5                     # aantal producten tegelijk controleren
+OPNIEUW_ZOEKEN_NA_UUR = 24           # niet-gekoppelde producten maar 1x per dag opnieuw zoeken
 # Hoeveel stuks er maximaal besteld kunnen worden = de echte voorraad bij tennispro.nl.
 # VEILIGHEIDSMARGE: zoveel stuks minder tonen dan tennispro.nl heeft
 # (bv. 1 als ook andere klanten van tennispro.nl tussen twee controles kunnen kopen).
@@ -66,7 +71,7 @@ class FetchError(Exception):
     pass
 
 
-def fetch_text(url, timeout=20, retries=2):
+def fetch_text(url, timeout=12, retries=1):
     last = None
     for attempt in range(retries + 1):
         try:
@@ -77,9 +82,16 @@ def fetch_text(url, timeout=20, retries=2):
             if e.code == 404:
                 raise FetchError(f"404 {url}")
             last = e
+            if e.code == 429:       # te veel verzoeken: even wachten
+                try:
+                    wacht = min(int(e.headers.get("Retry-After", "5")), 10)
+                except Exception:
+                    wacht = 5
+                time.sleep(wacht)
+                continue
         except Exception as e:
             last = e
-        time.sleep(1.5 * (attempt + 1))
+        time.sleep(1)
     raise FetchError(f"{url}: {last}")
 
 
@@ -347,7 +359,6 @@ def find_handle(page):
                 best = (h, sc, c["title"])
         if best[1] >= 0.95:
             break
-        time.sleep(0.15)
     if best[0] and best[1] >= MIN_MATCH_SCORE:
         return best
     return (None, best[1], best[0] or "")
@@ -487,7 +498,7 @@ def get_shopify_product(handle):
                 q = probe_quantity(vid, title)
                 if q is not None:
                     counts[vid] = q
-                time.sleep(0.3)
+                time.sleep(0.1)
     return title, variants, counts
 
 
@@ -532,45 +543,66 @@ def main():
         print("FOUT: geen producten gevonden in de sitemap; stock.json blijft ongewijzigd.")
         sys.exit(1)
 
-    pogingen, mislukt = 0, 0
-    for url in urls:
+    cache = {}
+    if os.path.exists(CACHE_FILE):
+        try:
+            with open(CACHE_FILE, encoding="utf-8") as f:
+                cache = json.load(f)
+        except Exception:
+            cache = {}
+    start = time.time()
+    deadline = start + MAX_DUUR_MINUTEN * 60
+
+    def verwerk(url):
+        out = {"results": {}, "ok": [], "niet": [], "variant": [], "fout": [],
+               "poging": False, "mislukt": False, "overgeslagen": False, "prefixes": []}
+        if time.time() > deadline:
+            out["overgeslagen"] = True
+            return out
         try:
             page = extract_page_info(url)
         except Exception as e:
             print(f"   kon {url} niet lezen: {e}")
-            continue
-        time.sleep(0.1)
+            out["overgeslagen"] = True
+            return out
+        results = out["results"]
+        out["prefixes"] = [f"jw_{page['id']}"] + [norm_key(split_sku(s)[0]) for s in page["skus"]]
 
         keys_page = [norm_key(s) for s in page["skus"]] + ([f"jw_{page['id']}"] if page["id"] else [])
         if any(k in negeren for k in keys_page) or norm_key(page["slug"]) in negeren:
-            continue
+            return out
 
+        cache_key = page["id"] or page["url"]
         vast = koppeling_voor(page, op_nr, op_naam)
+        c = cache.get(cache_key) or {}
         if vast:
-            handle, score, gevonden_titel = vast, 1.0, "(vaste koppeling)"
+            handle, score = vast, 1.0
+        elif c.get("handle") and c.get("titel") == page["title"]:
+            handle, score = c["handle"], c.get("score", 1.0)
+        elif c and not c.get("handle") and c.get("titel") == page["title"] and \
+                time.time() - c.get("t", 0) < OPNIEUW_ZOEKEN_NA_UUR * 3600:
+            handle, score = None, c.get("score", 0.0)
         else:
-            handle, score, gevonden_titel = find_handle(page)
+            handle, score, _ = find_handle(page)
+            cache[cache_key] = {"handle": handle, "score": round(score, 2), "titel": page["title"], "t": int(time.time())}
         if not handle:
-            rapport_niet.append(f"| {page['title'] or page['slug']} | {', '.join(page['skus']) or '-'} | {page['url']} | beste score {score:.2f} |")
+            out["niet"].append(f"| {page['title'] or page['slug']} | {', '.join(page['skus']) or '-'} | {page['url']} | beste score {score:.2f} |")
             print(f"   NIET GEKOPPELD: {page['title']} ({', '.join(page['skus'])})")
-            continue
+            return out
 
-        pogingen += 1
+        out["poging"] = True
         try:
             sp_title, variants, counts = get_shopify_product(handle)
         except Exception as e:
-            mislukt += 1
-            rapport_fout.append(f"| {page['title']} | {handle} | {e} |")
+            if "404" in str(e):
+                cache.pop(cache_key, None)      # product verdwenen/hernoemd: volgende keer opnieuw zoeken
+            out["mislukt"] = True
+            out["fout"].append(f"| {page['title']} | {handle} | {e} |")
             print(f"   ophalen mislukt voor {handle}: {e} -> vorige status blijft staan")
-            prefixes = [f"jw_{page['id']}"] + [norm_key(split_sku(s)[0]) for s in page["skus"]]
-            for k, v in old.items():
-                if any(k == p or k.startswith(p + "_") for p in prefixes if p):
-                    results[k] = v
-            continue
+            return out
         if not variants:
-            rapport_fout.append(f"| {page['title']} | {handle} | geen varianten |")
-            continue
-
+            out["fout"].append(f"| {page['title']} | {handle} | geen varianten |")
+            return out
         # variantcode -> status
         per_code = {}
         for v in variants:
@@ -603,7 +635,7 @@ def main():
             elif code and code in per_code:
                 put(norm_key(sku), per_code[code])
             elif code:
-                rapport_variant.append(f"| {page['title']} | {sku} | {', '.join(sorted(per_code)) or '-'} | {handle} |")
+                out["variant"].append(f"| {page['title']} | {sku} | {', '.join(sorted(per_code)) or '-'} | {handle} |")
                 if ONTBREKENDE_VARIANT_IS_ROOD:
                     put(norm_key(sku), {"status": "red", "text": "Niet op voorraad", "count": 0})
                     if jw:
@@ -614,10 +646,36 @@ def main():
             for code, st in per_code.items():
                 results.setdefault(f"{b}_{code}", st)
 
-        rapport_ok.append(f"| {page['title']} | {', '.join(page['skus']) or '-'} | {handle} | {score:.2f} | "
+        out["ok"].append(f"| {page['title']} | {', '.join(page['skus']) or '-'} | {handle} | {score:.2f} | "
                           + ", ".join(f"{c}={per_code[c]['count'] if per_code[c]['count'] is not None else ('?' if per_code[c]['status'] != 'red' else 0)}" for c in sorted(per_code)) + " |")
         print(f"   OK {page['title'][:45]:45} -> {handle} ({len(variants)} var, score {score:.2f})")
-        time.sleep(0.2)
+        return out
+
+    pogingen, mislukt, overgeslagen = 0, 0, 0
+    with ThreadPoolExecutor(max_workers=GELIJKTIJDIG) as pool:
+        futures = [pool.submit(verwerk, u) for u in urls]
+        for fut in as_completed(futures):
+            try:
+                o = fut.result()
+            except Exception as e:
+                print(f"   onverwachte fout: {e}")
+                continue
+            results.update(o["results"])
+            rapport_ok += o["ok"]; rapport_niet += o["niet"]
+            rapport_variant += o["variant"]; rapport_fout += o["fout"]
+            pogingen += o["poging"]; mislukt += o["mislukt"]
+            if o["overgeslagen"]:
+                overgeslagen += 1
+            if o["mislukt"] or o["overgeslagen"]:
+                for k, v in old.items():
+                    if k not in results and (o["overgeslagen"] and not o["prefixes"]
+                                             or any(k == p or k.startswith(p + "_") for p in o["prefixes"] if p)):
+                        results[k] = v
+
+    duur = int(time.time() - start)
+    print(f"   Duur: {duur // 60} min {duur % 60} s. Overgeslagen (tijdslimiet/fout): {overgeslagen}")
+    with open(CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=1, sort_keys=True)
 
     if pogingen and mislukt > pogingen / 2:
         print(f"FOUT: {mislukt}/{pogingen} producten konden niet opgehaald worden; stock.json blijft ongewijzigd.")
