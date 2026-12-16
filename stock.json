@@ -4,6 +4,16 @@
     "text": "Op voorraad",
     "count": 11
   },
+  "730002": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "730010_136": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": 10
+  },
   "751233_136": {
     "status": "green",
     "text": "Op voorraad",
@@ -1329,6 +1339,11 @@
     "text": "Op voorraad",
     "count": 50
   },
+  "jw_23496158": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
   "jw_23608888": {
     "status": "green",
     "text": "Op voorraad",
@@ -1384,10 +1399,30 @@
     "text": "Op voorraad",
     "count": 27
   },
+  "jw_23609493": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
   "jw_23610707": {
     "status": "green",
     "text": "Op voorraad",
-    "count": 26
+    "count": 25
+  },
+  "jw_23610853": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "jw_24326549": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": 10
+  },
+  "jw_24326774": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
   },
   "koker_met_4_head_tour_xt_ballen_350400062": {
     "status": "green",
@@ -1598,6 +1633,11 @@
     "status": "green",
     "text": "Op voorraad",
     "count": null
+  },
+  "pluxqcar25": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
   },
   "prince_test_tour_98_racket_305_g_101302626": {
     "status": "green",
@@ -3064,9 +3104,19 @@
     "text": "Op voorraad",
     "count": 27
   },
+  "wr8058101": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
+  "wr8058201": {
+    "status": "red",
+    "text": "Niet op voorraad",
+    "count": 0
+  },
   "wrb0000901ns": {
     "status": "green",
     "text": "Op voorraad",
-    "count": 26
+    "count": 25
   }
 }
