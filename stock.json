@@ -15,9 +15,9 @@
     "count": 9
   },
   "730012_136": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "orange",
+    "text": "Nog 3 op voorraad",
+    "count": 3
   },
   "751233_136": {
     "status": "green",
@@ -1237,7 +1237,7 @@
   "jw_21119285": {
     "status": "green",
     "text": "Op voorraad",
-    "count": 6
+    "count": 5
   },
   "jw_21119285_39": {
     "status": "red",
@@ -1262,7 +1262,7 @@
   "jw_21119285_41_5": {
     "status": "green",
     "text": "Op voorraad",
-    "count": 6
+    "count": 5
   },
   "jw_21119285_42": {
     "status": "green",
@@ -1430,9 +1430,9 @@
     "count": 50
   },
   "jw_24326959": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "orange",
+    "text": "Nog 3 op voorraad",
+    "count": 3
   },
   "jw_24389310": {
     "status": "green",
@@ -1457,14 +1457,29 @@
   "jw_24393757": {
     "status": "green",
     "text": "Op voorraad",
-    "count": null
+    "count": 50
   },
   "jw_24393757_125": {
     "status": "green",
     "text": "Op voorraad",
-    "count": null
+    "count": 50
   },
   "jw_24393757_130": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "jw_24395727": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "jw_24395727_125": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "jw_24395727_130": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
@@ -1892,9 +1907,19 @@
   "tas_bob_bk_125": {
     "status": "green",
     "text": "Op voorraad",
-    "count": null
+    "count": 50
   },
   "tas_bob_bk_130": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tas_bob_ye_125": {
+    "status": "green",
+    "text": "Op voorraad",
+    "count": null
+  },
+  "tas_bob_ye_130": {
     "status": "green",
     "text": "Op voorraad",
     "count": null
