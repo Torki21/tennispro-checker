@@ -1,6 +1,6 @@
 # Voorraadkoppeling tennisprogent.be <-> tennispro.nl
 
-Bijgewerkt: 2026-12-23 19:44 UTC  
+Bijgewerkt: 2026-12-25 19:51 UTC  
 Gekoppeld: 9 · Niet gekoppeld: 104 · Ontbrekende varianten: 1 · Ophaalfouten: 8
 
 ## Niet gekoppeld (geen badge op de site)
@@ -13,14 +13,14 @@ Voeg deze toe in koppelingen.json.
 | TENNISPRO CB-20 ELEKTRONISCHE BESPANMACHINE MET VOET | CB20 | https://www.tennisprogent.be/product/21120980/tennispro-cb-20-elektronische-bespanmachine-met-voet | beste score 0.00 |
 | ADIDAS BARICADE 13 GRAVEL TENNISSCHOENEN | - | https://www.tennisprogent.be/product/21126093/adidas-baricade-13-gravel-tennisschoenen | beste score 0.40 |
 | TENNISPRO CADEAUBON | - | https://www.tennisprogent.be/product/21157603/tennispro-cadeaubon | beste score -9.00 |
-| TENNISPRO CADEAUBON | - | https://www.tennisprogent.be/product/21157651/tennispro-cadeaubon | beste score -9.00 |
 | TENNISPRO CADEAUBON | - | https://www.tennisprogent.be/product/21157645/tennispro-cadeaubon | beste score -9.00 |
+| TENNISPRO CADEAUBON | - | https://www.tennisprogent.be/product/21157651/tennispro-cadeaubon | beste score -9.00 |
 | TENNISPRO CADEAUBON | - | https://www.tennisprogent.be/product/21358518/tennispro-cadeaubon | beste score -9.00 |
 | TENNISPRO CADEAUBON | - | https://www.tennisprogent.be/product/21358523/tennispro-cadeaubon | beste score -9.00 |
 | TENNISPRO CADEAUBON | - | https://www.tennisprogent.be/product/21358530/tennispro-cadeaubon | beste score -9.00 |
 | TENNISPRO CADEAUBON | - | https://www.tennisprogent.be/product/21358580/tennispro-cadeaubon | beste score -9.00 |
-| WILSON RF TOURNAMENT 9R TENNISTAS | WR8043301 | https://www.tennisprogent.be/product/21361776/wilson-rf-tournament-9r-tennistas | beste score -9.00 |
 | SLINGERBAG TENNIS TOURNAMENT PACK | R10001B | https://www.tennisprogent.be/product/21359194/slingerbag-tennis-tournament-pack | beste score -9.00 |
+| WILSON RF TOURNAMENT 9R TENNISTAS | WR8043301 | https://www.tennisprogent.be/product/21361776/wilson-rf-tournament-9r-tennistas | beste score -9.00 |
 | WILSON RF TOURNAMENT 15R TENNISTAS | WR8032701 | https://www.tennisprogent.be/product/21361852/wilson-rf-tournament-15r-tennistas | beste score -9.00 |
 | Sweater ronde hals (unisex) Navy | - | https://www.tennisprogent.be/product/21416887/sweater-ronde-hals-unisex-navy | beste score -9.00 |
 | Sweater met capuchon (unisex) Navy | - | https://www.tennisprogent.be/product/21418394/sweater-met-capuchon-unisex-navy | beste score -9.00 |
@@ -34,8 +34,8 @@ Voeg deze toe in koppelingen.json.
 | Sportshirt ronde hals (heren) Wit | - | https://www.tennisprogent.be/product/21420717/sportshirt-ronde-hals-heren-wit | beste score -9.00 |
 | T-shirt ronde hals (heren) Aloe | - | https://www.tennisprogent.be/product/21420848/t-shirt-ronde-hals-heren-aloe | beste score -9.00 |
 | T-shirt ronde hals (heren) Navy | - | https://www.tennisprogent.be/product/21427193/t-shirt-ronde-hals-heren-navy | beste score -9.00 |
-| T-shirt ronde hals (dames) Aloe | - | https://www.tennisprogent.be/product/21427346/t-shirt-ronde-hals-dames-aloe | beste score -9.00 |
 | T-shirt ronde hals (heren) Petrol | - | https://www.tennisprogent.be/product/21427279/t-shirt-ronde-hals-heren-petrol | beste score -9.00 |
+| T-shirt ronde hals (dames) Aloe | - | https://www.tennisprogent.be/product/21427346/t-shirt-ronde-hals-dames-aloe | beste score -9.00 |
 | T-shirt ronde hals (dames) Navy | - | https://www.tennisprogent.be/product/21427384/t-shirt-ronde-hals-dames-navy | beste score -9.00 |
 | Sporttop ronde hals (dames) Munt | - | https://www.tennisprogent.be/product/21431489/sporttop-ronde-hals-dames-munt | beste score -9.00 |
 | Sporttop ronde hals (dames) Wit | - | https://www.tennisprogent.be/product/21431591/sporttop-ronde-hals-dames-wit | beste score -9.00 |
@@ -49,10 +49,10 @@ Voeg deze toe in koppelingen.json.
 | Sweater met capuchon junior (unisex) Black | - | https://www.tennisprogent.be/product/21433756/sweater-met-capuchon-junior-unisex-black | beste score -9.00 |
 | Joggingbroek junior (unisex) Navy | - | https://www.tennisprogent.be/product/21433817/joggingbroek-junior-unisex-navy | beste score -9.00 |
 | T-shirt ronde hals junior (unisex) Aloe | - | https://www.tennisprogent.be/product/21434038/t-shirt-ronde-hals-junior-unisex-aloe | beste score -9.00 |
+| Rugzak junior | - | https://www.tennisprogent.be/product/21435593/rugzak-junior | beste score -9.00 |
 | T-shirt ronde hals junior (unisex) Navy | - | https://www.tennisprogent.be/product/21434885/t-shirt-ronde-hals-junior-unisex-navy | beste score -9.00 |
 | T-shirt ronde hals junior (unisex) Petrol | - | https://www.tennisprogent.be/product/21434944/t-shirt-ronde-hals-junior-unisex-petrol | beste score -9.00 |
 | Sportshirt ronde hals junior (unisex) Munt | - | https://www.tennisprogent.be/product/21434977/sportshirt-ronde-hals-junior-unisex-munt | beste score -9.00 |
-| Rugzak junior | - | https://www.tennisprogent.be/product/21435593/rugzak-junior | beste score -9.00 |
 | Sportshirt ronde hals junior (unisex) Navy | - | https://www.tennisprogent.be/product/21435403/sportshirt-ronde-hals-junior-unisex-navy | beste score -9.00 |
 | Rackets Matchen – 2 Tennisrackets | - | https://www.tennisprogent.be/product/21597105/rackets-matchen-2-tennisrackets | beste score -9.00 |
 | SLINGERBAG TENNIS GRAND SLAM + DOOS 72 BALLEN DUNLOP FORT TR PLUS | R10050A | https://www.tennisprogent.be/product/21436263/slingerbag-tennis-grand-slam-doos-72-ballen-dunlop-fort-tr-plus | beste score -9.00 |
@@ -68,8 +68,8 @@ Voeg deze toe in koppelingen.json.
 | PADEL PRO S + TUBE 3 BALLEN | 540303 | https://www.tennisprogent.be/product/22029466/padel-pro-s-tube-3-ballen | beste score -9.00 |
 | PADEL PRO S + DOOS MET 24 TUBES | 540303-CARTON | https://www.tennisprogent.be/product/22029527/padel-pro-s-doos-met-24-tubes | beste score -9.00 |
 | PADEL DOOS MET 8 PAKKEN VAN 3 TUBES 3 BALLEN | 575651-CARTON | https://www.tennisprogent.be/product/22029659/padel-doos-met-8-pakken-van-3-tubes-3-ballen | beste score -9.00 |
-| HEAD Tour - Tube (4 ballen) | - | https://www.tennisprogent.be/product/22096745/head-tour-tube-4-ballen | beste score -9.00 |
 | HEAD Tour XT - Karton (18 tubes / 72 ballen) | 570824-18 | https://www.tennisprogent.be/product/22096424/head-tour-xt-karton-18-tubes-72-ballen | beste score -9.00 |
+| HEAD Tour - Tube (4 ballen) | - | https://www.tennisprogent.be/product/22096745/head-tour-tube-4-ballen | beste score -9.00 |
 | HEAD Tour XT - Tube (4 ballen) | 570824 | https://www.tennisprogent.be/product/22096578/head-tour-xt-tube-4-ballen | beste score -9.00 |
 | HEAD Tour - Karton (18 tubes / 72 ballen) | 570704-18 | https://www.tennisprogent.be/product/22096634/head-tour-karton-18-tubes-72-ballen | beste score -9.00 |
 | BABOLAT PURE AERO 98 GEN9 (305 GR) | 101567-1 | https://www.tennisprogent.be/product/22231924/babolat-pure-aero-98-gen9-305-gr | beste score -9.00 |
@@ -92,8 +92,8 @@ Voeg deze toe in koppelingen.json.
 | Tennispro Tour Ace Snarenrol 200m | TA-BOB-BK-120 | https://www.tennisprogent.be/product/24481443/tennispro-tour-ace-200m-zwart | beste score -9.00 |
 | Tennispro Tour Ace Snarenrol 200m | TA-BOB-SI-120 | https://www.tennisprogent.be/product/24481966/tennispro-tour-ace-200m-grijs | beste score -9.00 |
 | Tennispro Tour Ace Snarenrol 200m | TA-BOB-YE-120 | https://www.tennisprogent.be/product/24488178/tennispro-tour-ace-200m-geel | beste score -9.00 |
-| Tennispro Synthetic Gut Snarenrol 200m | SG-BOB-WH-125 | https://www.tennisprogent.be/product/24489880/tennispro-synthetic-gut-200m-wit | beste score -9.00 |
 | Tennispro Synthetic Gut Snarenrol 200m | SG-BOB-BK-120 | https://www.tennisprogent.be/product/24488356/tennispro-synthetic-gut-200m-zwart | beste score -9.00 |
+| Tennispro Synthetic Gut Snarenrol 200m | SG-BOB-WH-125 | https://www.tennisprogent.be/product/24489880/tennispro-synthetic-gut-200m-wit | beste score -9.00 |
 | Tennispro Synthetic Gut Snarenrol 200m | SG-BOB-YE-125 | https://www.tennisprogent.be/product/24490909/tennispro-synthetic-gut-200m-geel | beste score -9.00 |
 | TENNISPRO Synthetic Gut 200m Blauw | SG-BOB-BL-125 | https://www.tennisprogent.be/product/24490988/tennispro-synthetic-gut-200m-blauw | beste score -9.00 |
 | Babolat Team Tennisballen Doos (18x4 Tubes) | 502035-18 | https://www.tennisprogent.be/product/24493457/babolat-team-karton-18-tubes-4-ballen | beste score -9.00 |
@@ -111,8 +111,8 @@ Voeg deze toe in koppelingen.json.
 | ProKennex Kinetic Q30 Oversize (ca. 2015/2016) – Gebruikt Testracket (Grip 2) | - | https://www.tennisprogent.be/product/25203788/prokennex-kinetic-q30-oversize-ca-2015-2016-gebruikt-testracket-grip-2 | beste score -9.00 |
 | ProKennex Kinetic Ki 5 320 (ca. 2013/2014) – Gebruikt Testracket (Grip 3) | KKI5320-2018-3 | https://www.tennisprogent.be/product/25202354/prokennex-kinetic-ki-5-320-ca-2013-2014-gebruikt-testracket-grip-3 | beste score -9.00 |
 | HEAD Graphene 360 Extreme S (280g) – Gebruikt Testracket (Grip 2) | 232217 | https://www.tennisprogent.be/product/25204477/head-graphene-360-extreme-s-280g-gebruikt-testracket-grip-2 | beste score -9.00 |
-| HEAD Graphene 360 Extreme MP (300g) – Gebruikt Testracket (Grip 3) | 235320-3-TEST-MAG | https://www.tennisprogent.be/product/25215056/head-graphene-360-extreme-mp-300g-gebruikt-testracket-grip-3 | beste score -9.00 |
 | HEAD YouTek Extreme Lite (265g) – Gebruikt Testracket (Grip 2) | - | https://www.tennisprogent.be/product/25215286/head-youtek-extreme-lite-265g-gebruikt-testracket-grip-2 | beste score -9.00 |
+| HEAD Graphene 360 Extreme MP (300g) – Gebruikt Testracket (Grip 3) | 235320-3-TEST-MAG | https://www.tennisprogent.be/product/25215056/head-graphene-360-extreme-mp-300g-gebruikt-testracket-grip-3 | beste score -9.00 |
 
 ## Uitvoering bestaat niet op tennispro.nl
 
@@ -131,18 +131,18 @@ Voeg deze toe in koppelingen.json.
 | Wilson Defyer Super Tour 9 Tennistas | wilson-defyer-super-tour-9-tas | https://www.tennispro.nl/products/wilson-defyer-super-tour-9-tas.js: HTTP Error 429: Too Many Requests |
 | Wilson Defyer Rugzak | wilson-defyer-rugzak | https://www.tennispro.nl/products/wilson-defyer-rugzak.js: HTTP Error 429: Too Many Requests |
 | Wilson Defyer Duffel | wilson-defyer-duffeltas | https://www.tennispro.nl/products/wilson-defyer-duffeltas.js: HTTP Error 429: Too Many Requests |
-| Babolat Ballenmand op Wielen (120 Ballen) | babolat-ballenmand-op-wielen-120-ballen | https://www.tennispro.nl/products/babolat-ballenmand-op-wielen-120-ballen.js: HTTP Error 429: Too Many Requests |
+| TENNISPRO Tour Ace Spin 200m Geel | tennispro-tour-ace-spin-haspel-200-meter-1 | https://www.tennispro.nl/products/tennispro-tour-ace-spin-haspel-200-meter-1.js: HTTP Error 429: Too Many Requests |
 
 ## Gekoppeld — controleer of de rechterkolom het juiste product is
 
 | JouwWeb-product | Artikelnummer(s) | tennispro.nl-product | Score | Stuks per uitvoering (? = onbeperkt/onbekend) |
 |---|---|---|---|---|
-| BABOLAT PURE DRIVE RH12 TENNISTAS (NIEUW) | 751233-136 | babolat-pure-drive-rh12-new-tennistas | 1.00 |  |
 | BULLPADEL VERTEX 03 LIGHT XSERIES PADELRACKET | 448487 | padelracket-bullpadel-vertex-03-light-xseries | 1.00 |  |
 | Tweedehands Babolat Evo Strike (290g) kopen? | - | babolat-evo-strike-tennisracket-290-g | 1.00 | 1=3, 2=?, 3=? |
 | ASICS COURT FF 3 GRAVEL SCHOENEN | - | asics-court-ff3-tennisschoenen-alle-ondergronden-3 | 0.67 | 39=0, 39_5=0, 40=0, 40_5=0, 41_5=5, 42=?, 42_5=?, 43_5=?, 44=?, 44_5=?, 45=?, 46=?, 46_5=0, 47=0, 48=0 |
-| Babolat Ballenmand (72 ballen) | 730002 | babolat-ballenmand-voor-72-ballen | 1.00 |  |
+| BABOLAT PURE DRIVE RH12 TENNISTAS (NIEUW) | 751233-136 | babolat-pure-drive-rh12-new-tennistas | 1.00 |  |
+| Babolat Ballenmand op Wielen (120 Ballen) | 730010-136 | babolat-ballenmand-op-wielen-120-ballen | 0.75 |  |
 | Babolat Ballentas (120 Ballen) | 730012-136 | babolat-ballentas-capaciteit-120-ballen | 1.00 |  |
-| TENNISPRO Tour Ace Rough 200m | TAR-BOB-SI-120 | spoel-tennispro-tour-ace-rough-200-meter | 1.00 | 125=50, 130=50 |
-| TENNISPRO Tour Ace Spin 200m Zwart | TAS-BOB-BK-125 | tennispro-tour-ace-spin-haspel-200-meter-2 | 1.00 | 125=50, 130=? |
-| TENNISPRO Tour Ace Spin 200m Geel | TAS-BOB-YE-125 | tennispro-tour-ace-spin-haspel-200-meter-1 | 1.00 | 125=?, 130=? |
+| Babolat Ballenmand (72 ballen) | 730002 | babolat-ballenmand-voor-72-ballen | 1.00 |  |
+| TENNISPRO Tour Ace Rough 200m | TAR-BOB-SI-120 | spoel-tennispro-tour-ace-rough-200-meter | 1.00 | 125=50, 130=? |
+| TENNISPRO Tour Ace Spin 200m Zwart | TAS-BOB-BK-125 | tennispro-tour-ace-spin-haspel-200-meter-2 | 1.00 | 125=?, 130=? |
