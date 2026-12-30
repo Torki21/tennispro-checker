@@ -16,8 +16,8 @@
   },
   "730012_136": {
     "status": "orange",
-    "text": "Nog 3 op voorraad",
-    "count": 3
+    "text": "Nog 2 op voorraad",
+    "count": 2
   },
   "751233_136": {
     "status": "green",
@@ -1431,8 +1431,8 @@
   },
   "jw_24326959": {
     "status": "orange",
-    "text": "Nog 3 op voorraad",
-    "count": 3
+    "text": "Nog 2 op voorraad",
+    "count": 2
   },
   "jw_24389310": {
     "status": "green",
@@ -1457,12 +1457,12 @@
   "jw_24393757": {
     "status": "green",
     "text": "Op voorraad",
-    "count": null
+    "count": 50
   },
   "jw_24393757_125": {
     "status": "green",
     "text": "Op voorraad",
-    "count": null
+    "count": 50
   },
   "jw_24393757_130": {
     "status": "green",
@@ -1907,7 +1907,7 @@
   "tas_bob_bk_125": {
     "status": "green",
     "text": "Op voorraad",
-    "count": null
+    "count": 50
   },
   "tas_bob_bk_130": {
     "status": "green",
