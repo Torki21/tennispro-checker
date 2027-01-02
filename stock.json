@@ -2,7 +2,7 @@
   "448487": {
     "status": "green",
     "text": "Op voorraad",
-    "count": 7
+    "count": 5
   },
   "730002": {
     "status": "green",
@@ -15,9 +15,9 @@
     "count": 4
   },
   "730012_136": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "orange",
+    "text": "Nog 2 op voorraad",
+    "count": 2
   },
   "751233_136": {
     "status": "green",
@@ -1317,7 +1317,7 @@
   "jw_21119324": {
     "status": "green",
     "text": "Op voorraad",
-    "count": 7
+    "count": 5
   },
   "jw_21122872": {
     "status": "orange",
@@ -1430,14 +1430,14 @@
     "count": 50
   },
   "jw_24326959": {
-    "status": "green",
-    "text": "Op voorraad",
-    "count": null
+    "status": "orange",
+    "text": "Nog 2 op voorraad",
+    "count": 2
   },
   "jw_24389310": {
     "status": "green",
     "text": "Op voorraad",
-    "count": null
+    "count": 50
   },
   "jw_24389310_120": {
     "status": "red",
@@ -1447,7 +1447,7 @@
   "jw_24389310_125": {
     "status": "green",
     "text": "Op voorraad",
-    "count": null
+    "count": 50
   },
   "jw_24389310_130": {
     "status": "green",
@@ -1897,7 +1897,7 @@
   "tar_bob_si_125": {
     "status": "green",
     "text": "Op voorraad",
-    "count": null
+    "count": 50
   },
   "tar_bob_si_130": {
     "status": "green",
